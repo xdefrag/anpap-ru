@@ -1,0 +1,12 @@
+{{ define "main" }}
+<article class="markdown book-article">
+  <h1>{{ site.Title }}</h1>
+  <p>Блог <strong>Anarcho Papist</strong> Брайса Лалиберте (2013–2015): анархизм, католицизм, неореакция, Gnon, гилеморфизм, меметика.</p>
+  <p><a href="{{ (site.GetPage "/posts").RelPermalink }}">Архив статей</a> · <a href="{{ (site.GetPage "/glossary").RelPermalink }}">Глоссарий</a> · <a href="{{ (site.GetPage "/pages/neoreactionary-canon").RelPermalink }}">Неореакционный канон</a> · <a href="{{ (site.GetPage "/pages/reactionary-readings").RelPermalink }}">Реакционное чтение</a></p>
+  <h2>Последние статьи</h2>
+  {{- $pages := where site.RegularPages "Section" "posts" -}}
+  {{- range first 10 $pages.ByDate.Reverse }}
+    {{ partial "posts/card" . }}
+  {{- end }}
+</article>
+{{ end }}

@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article class="markdown book-article">
+  <h1>Категории</h1>
+  <ul>
+  {{- range .Pages }}
+    {{- $term := .Data.Term | default .Title -}}
+    <li><a href="{{ .RelPermalink }}">{{ index hugo.Data.names.categories $term | default $term }}</a> ({{ len .Pages }})</li>
+  {{- end }}
+  </ul>
+</article>
+{{ end }}

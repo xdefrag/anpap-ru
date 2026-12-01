@@ -1,0 +1,25 @@
+{{- $entries := sort hugo.Data.glossary "en" -}}
+{{- range $g := $entries }}
+<section class="gl-entry">
+  <h3 id="{{ $g.id }}"><span lang="en">{{ $g.en }}</span> — <span class="gl-ru">{{ $g.ru }}</span></h3>
+  <p>{{ $g.definition | safeHTML }}</p>
+  <dl>
+    {{- with $g.author }}<dt>Происхождение</dt><dd>{{ . }}</dd>{{ end }}
+    {{- with $g.tip }}<dt>Подсказка</dt><dd>{{ . }}</dd>{{ end }}
+    {{- with $g.source }}<dt>Источник</dt><dd>{{ . | safeHTML }}</dd>{{ end }}
+    {{- with $g.where }}
+    <dt>Где встречается</dt>
+    <dd>
+      {{- range $i, $slug := . -}}
+        {{- if $i }}; {{ end -}}
+        {{- with (index (where site.RegularPages "Params.post" $slug) 0) -}}
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        {{- else -}}
+          <span>{{ $slug }}</span>
+        {{- end -}}
+      {{- end }}
+    </dd>
+    {{- end }}
+  </dl>
+</section>
+{{- end }}

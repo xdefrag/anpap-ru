@@ -1,0 +1,18 @@
+{{- /* Карточка «Об оригинале» для статьи блога. */ -}}
+<dl class="canon-about">
+  <dt>Автор</dt><dd>{{ .Params.author | default "Брайс Лалиберте" }}</dd>
+  <dt>Дата</dt><dd>{{ partial "posts/date-ru" .Date }}</dd>
+  <dt>Оригинал</dt><dd><i lang="en">{{ .Params.original_title }}</i></dd>
+  {{- with .Params.categories }}
+  <dt>Категории</dt><dd>{{ partial "posts/category-links" . }}</dd>
+  {{- end }}
+  {{- with .Params.tags }}
+  <dt>Теги</dt><dd>{{ partial "posts/tag-links" . }}</dd>
+  {{- end }}
+  {{- with .Params.original_url }}
+  <dt>Источник</dt><dd><a href="{{ . }}" rel="noreferrer">Оригинал на Wayback Machine</a></dd>
+  {{- end }}
+  {{- with .Params.series }}
+  <dt>Серия</dt><dd>{{ . }}{{ with $.Params.part }}, часть {{ . }}{{ end }}</dd>
+  {{- end }}
+</dl>

@@ -1,0 +1,5 @@
+{{- range $i, $t := . -}}
+  {{- if $i }} · {{ end -}}
+  {{- $ru := index hugo.Data.names.tags $t | default $t -}}
+  <a href="{{ (site.GetPage (printf "/tags/%s" (urlize $t))).RelPermalink }}">{{ $ru }}</a>
+{{- end -}}

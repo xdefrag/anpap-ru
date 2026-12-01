@@ -1,0 +1,21 @@
+{{- $pages := where site.RegularPages "Section" "posts" -}}
+{{- $pages = $pages.ByDate -}}
+{{- $i := -1 -}}
+{{- range $j, $p := $pages -}}{{- if eq $p.RelPermalink $.RelPermalink -}}{{- $i = $j -}}{{- end -}}{{- end -}}
+{{- if ge $i 0 -}}
+<nav class="canon-nav" aria-label="Навигация по статьям">
+  <div class="canon-nav-prev">
+    {{- if gt $i 0 -}}
+      {{- $p := index $pages (sub $i 1) -}}
+      <small>← Назад</small><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>
+    {{- end -}}
+  </div>
+  <div class="canon-nav-mid"><a href="{{ (site.GetPage "/posts").RelPermalink }}">Архив</a></div>
+  <div class="canon-nav-next">
+    {{- if lt (add $i 1) (len $pages) -}}
+      {{- $p := index $pages (add $i 1) -}}
+      <small>Вперёд →</small><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>
+    {{- end -}}
+  </div>
+</nav>
+{{- end -}}

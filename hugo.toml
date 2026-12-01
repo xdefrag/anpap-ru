@@ -1,0 +1,54 @@
+baseURL = '/'
+title = 'Анархо-папист'
+theme = 'hugo-book'
+locale = 'ru'
+defaultContentLanguage = 'ru'
+disablePathToLower = true
+
+[permalinks]
+  posts = '/posts/:slug/'
+
+[pagination]
+  pagerSize = 30
+
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+
+[markup.goldmark.renderer]
+  unsafe = true
+[markup.goldmark.extensions.typographer]
+  disable = true
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 3
+
+[params]
+  BookTheme = 'everforest-auto'
+  BookSection = 'posts'
+  BookSearch = true
+  BookToC = true
+  BookRepo = ''
+  BookCommit = ''
+  BookEdit = ''
+
+[[menu.before]]
+  name = 'Архив'
+  title = 'Архив'
+  pageRef = '/posts'
+  weight = 1
+[[menu.before]]
+  name = 'Глоссарий'
+  title = 'Глоссарий'
+  pageRef = '/glossary'
+  weight = 2
+[[menu.before]]
+  name = 'Канон'
+  title = 'Канон'
+  pageRef = '/pages/neoreactionary-canon'
+  weight = 3
+[[menu.before]]
+  name = 'Чтение'
+  title = 'Чтение'
+  pageRef = '/pages/reactionary-readings'
+  weight = 4

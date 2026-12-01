@@ -1,0 +1,31 @@
+{{- $categories := slice -}}
+{{- range $name, $taxonomy := site.Taxonomies.categories -}}
+  {{- $categories = $categories | append (dict "name" $name "count" $taxonomy.Count "page" $taxonomy.Page) -}}
+{{- end -}}
+{{- $categories = sort $categories "count" "desc" -}}
+<div class="tag-cloud">
+  <h3>Категории</h3>
+  <ul>
+    {{- range first 40 $categories }}
+    <li><a href="{{ .page.RelPermalink }}">{{ index hugo.Data.names.categories .name | default .name }}</a><span class="tag-count">{{ .count }}</span></li>
+    {{- end }}
+  </ul>
+  <a class="tag-all" href="{{ "/categories/" | relURL }}">Все категории</a>
+</div>
+{{- $tags := slice -}}
+{{- range $name, $taxonomy := site.Taxonomies.tags -}}
+  {{- $tags = $tags | append (dict "name" $name "count" $taxonomy.Count "page" $taxonomy.Page) -}}
+{{- end -}}
+{{- $tags = sort $tags "count" "desc" -}}
+<div class="tag-cloud">
+  <h3>Теги</h3>
+  <ul>
+    {{- range first 40 $tags }}
+    <li><a href="{{ .page.RelPermalink }}">{{ index hugo.Data.names.tags .name | default .name }}</a><span class="tag-count">{{ .count }}</span></li>
+    {{- end }}
+  </ul>
+  <a class="tag-all" href="{{ "/tags/" | relURL }}">Все теги</a>
+</div>
+<div class="canon-theme">
+  <button type="button" id="canon-theme-btn" title="Переключить тему: как в системе, светлая, тёмная">Тема: как в системе</button>
+</div>

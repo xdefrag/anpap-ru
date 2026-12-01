@@ -1,0 +1,2404 @@
+# Глоссарий «Неореакционного канона».
+# kind:    translated — в тексте стоит русский термин, оригинал в подсказке
+#          latin      — в тексте остаётся латиница, в подсказке краткое пояснение
+# status:  established — закрепившийся русский вариант
+#          adjacent    — общепринятый термин смежной дисциплины (по конкретному изданию не сверялся)
+#          translator  — вариант переводчика
+#          latin       — оставлен латиницей
+#          review      — перевод не решён: остаётся латиницей и попадает в список «На согласование»
+# decided: true — вариант утверждён владельцем перевода
+# tip:     пояснение в подсказке (для латиницы обязательно; для переведённых добавляется к оригиналу)
+# where:   slug страницы из data/canon.json или название эссе, где термин вводится
+# В текстах термин размечается как [слово в нужном падеже](term:id).
+- id: dark-enlightenment
+  en: Dark Enlightenment
+  ru: Тёмное Просвещение
+  kind: translated
+  status: established
+  author: Ник Ланд, 2012
+  tip: >-
+    течение Ланда: гоббсовское просвещение без веры в народное самовыражение
+  definition: >-
+    Название цикла Ланда и, шире, всего течения. У Ланда — «последовательное» гоббсовское
+    просвещение без руссоистской веры в народное самовыражение: там, где прогрессивное
+    просвещение видит политические идеалы, тёмное видит аппетиты. С прописных — когда это имя
+    течения; со строчных — когда Ланд сам пишет dark enlightenment как описательное выражение.
+  rejected: [Мрачное Просвещение, Тёмное Возрождение]
+  source: >-
+    Так в русских книжных изданиях о неореакции
+    (<a href="https://books.yandex.ru/books/uqEstuSb/read-online">Д. Герасимов, «Тёмное просвещение»</a>;
+    <a href="https://litres.com/book/yarvin-kertis/temnoe-prosveschenie-amerikanskie-konservatory-protiv-imperi-69325852/read/">сборник К. Ярвина, изд. «Родина», 2023</a>).
+  where: [the-dark-enlightenment-part-1, introduction-to-the-neoreaction]
+
+- id: neoreaction
+  en: Neoreaction, neo-reaction (NRx); neoreactionary
+  ru: неореакция; неореакционер, неореакционный
+  kind: translated
+  status: established
+  author: самоназвание течения; у Ланда — neo-reactionaries
+  tip: >-
+    течение против демократии и эгалитаризма, за формализованную власть
+  definition: >-
+    Течение, отвергающее демократию и эгалитаризм как итог пятисотлетнего проекта реформ и
+    предлагающее вернуться к традиционным формам правления либо «формализовать» власть.
+    В сборнике встречаются синонимы nu-reaction (оставлен латиницей) и Тёмное Просвещение.
+    Написание через дефис (neo-reaction) в переводе не различается.
+  rejected: [неореакционизм, неореакционист]
+  source: >-
+    «Неореакция (NRx)», «неореакционеры» — в
+    <a href="https://books.yandex.ru/books/uqEstuSb/read-online">книге Д. Герасимова</a> и в русском издании
+    <a href="https://books.yandex.ru/books/XQqaDHKX/read-online">Юк Хуэя, «Фрагментация будущего»</a>.
+  where: [introduction-to-the-neoreaction, the-dark-enlightenment-part-1]
+
+- id: cathedral
+  en: the Cathedral
+  ru: Собор
+  kind: translated
+  status: established
+  author: Менциус Молдбаг
+  tip: >-
+    правящий комплекс университетов, прессы и бюрократии
+  definition: >-
+    Правящая сущность демократического строя: университеты, пресса и связанная с ними
+    бюрократия, которые без единого центра вырабатывают и распространяют обязательное
+    мировоззрение. У Ланда — «подлинно господствующая инстанция демократического политического
+    строя». Всегда с прописной.
+  rejected: [Кафедрал, Кафедральный собор, Храм]
+  source: >-
+    «Собор» — в <a href="https://books.yandex.ru/books/uqEstuSb/read-online">книге Д. Герасимова</a>,
+    в названии русского сборника Ярвина («…против Империи и Собора») и в
+    <a href="https://vk.ru/@technocom_group-chto-takoe-sobor">русскоязычных обзорах</a>.
+  where: [the-dark-enlightenment-part-1, "An Open Letter to Open-Minded Progressives, Part 9"]
+
+- id: exit
+  en: Exit
+  ru: выход
+  kind: translated
+  status: established
+  author: Альберт Хиршман; в неореакцию перенесён Молдбагом, Патри Фридманом и Ландом
+  tip: >-
+    покинуть организацию или государство вместо борьбы внутри
+  definition: >-
+    Возможность покинуть организацию или государство вместо попыток повлиять на них изнутри.
+    Для неореакции свободный выход — единственная настоящая гарантия против дурного правления.
+    С прописной — только там, где так в оригинале (Voice-vs-Exit).
+  rejected: [уход, исход, бегство]
+  source: >-
+    Русское издание Хиршмана — <a href="https://wciom.ru/book-article/vykhod-golos-i-vernost-reakcija-na-upadok-firm-organizacii-i-gosudarstv">«Выход, голос и верность»</a>.
+    В публицистике встречается и «уход, протест и лояльность»
+    (<a href="https://www.vedomosti.ru/opinion/articles/2012/01/20/uhod_protest_i_loyalnost">«Ведомости»</a>), но книжный вариант — «выход».
+  where: [the-dark-enlightenment-part-1]
+
+- id: voice
+  en: Voice
+  ru: голос
+  kind: translated
+  status: established
+  author: Альберт Хиршман
+  tip: >-
+    влиять изнутри, высказываясь и участвуя
+  definition: >-
+    Попытка изменить положение дел, высказываясь и участвуя, а не уходя. У Ланда «голос» — это
+    сама демократия в её руссоистском изводе: государство как представление народной воли.
+  rejected: [протест, право голоса]
+  source: >-
+    По русскому изданию Хиршмана — <a href="https://wciom.ru/book-article/vykhod-golos-i-vernost-reakcija-na-upadok-firm-organizacii-i-gosudarstv">«Выход, голос и верность»</a>.
+  where: [the-dark-enlightenment-part-1]
+
+- id: formalism
+  en: Formalism; to formalize
+  ru: формализм; формализовать
+  kind: translated
+  status: translator
+  author: Менциус Молдбаг
+  tip: >-
+    закрепить действительную власть как формальную собственность
+  definition: >-
+    Принцип Молдбага: установить, кто обладает властью на деле, и закрепить это как формальную,
+    передаваемую собственность, чтобы за власть больше не приходилось бороться.
+  note: Прямая калька; с русским литературоведческим «формализмом» не связан.
+  where: [the-dark-enlightenment-part-1, "A Formalist Manifesto"]
+
+- id: neocameralism
+  en: Neocameralism, neo-cameralism
+  ru: неокамерализм; неокамералист, неокамералистский
+  kind: translated
+  status: translator
+  author: Менциус Молдбаг
+  tip: >-
+    государство как бизнес, которым владеют акционеры
+  definition: >-
+    Государство как бизнес, владеющий страной: собственность на него разделена на акции,
+    акционеры избирают совет, совет нанимает управляющих, жители — клиенты. Назван в честь
+    камерализма Фридриха Великого.
+  note: Калька по устоявшемуся историческому термину «камерализм».
+  where: [the-dark-enlightenment-part-1]
+
+- id: universalism
+  en: Universalism
+  ru: Универсализм
+  kind: translated
+  status: translator
+  author: Менциус Молдбаг
+  tip: >-
+    господствующая идеология Запада у Молдбага
+  definition: >-
+    Имя, которое Молдбаг даёт господствующей идеологии Запада, понимая её как нетеистическую
+    христианскую секту кальвинистской линии. Почти синонимы у него — прогрессивизм,
+    мультикультурализм, либерализм, политкорректность. С прописной, как у автора.
+  where: [the-dark-enlightenment-part-1]
+
+- id: progressivism
+  en: Progressivism; progressive
+  ru: прогрессивизм; прогрессист, прогрессистский
+  kind: translated
+  status: adjacent
+  tip: >-
+    вера в улучшение общества реформами ради равенства
+  definition: >-
+    Вера в то, что общество можно и должно последовательно улучшать реформами в сторону
+    равенства; в сборнике — главный противник. «Прогрессист» — носитель этих взглядов;
+    «прогрессивный» оставлен для нейтрального смысла (progressive enlightenment —
+    «прогрессивное просвещение»).
+  rejected: [прогрессизм, прогрессивист]
+  where: [introduction-to-the-neoreaction, the-dark-enlightenment-part-1]
+
+- id: whig-history
+  en: Whig history; Whig; Old Whig
+  ru: виговская история; виг; «старый виг»
+  kind: translated
+  status: adjacent
+  author: термин Герберта Баттерфилда (1931)
+  tip: >-
+    история как неизбежное движение к свободе и прогрессу
+  definition: >-
+    Взгляд на историю как на неизбежное движение от тёмного прошлого к свободе и прогрессу.
+    «Старый виг» — самоназвание Хайека, отказавшегося считать себя консерватором.
+  rejected: [вигская история, история вигов]
+  where: [the-dark-enlightenment-part-1, "An Open Letter to Open-Minded Progressives"]
+
+- id: time-preference
+  en: Time preference
+  ru: временное предпочтение
+  kind: translated
+  status: adjacent
+  author: австрийская школа; у Ланда — через Хоппе
+  tip: >-
+    предпочтение настоящего блага будущему
+  definition: >-
+    Степень, в которой настоящее благо предпочитается будущему. Низкое временное предпочтение
+    означает готовность откладывать и накапливать; по Хоппе и Ланду, цивилизация как процесс и
+    есть его снижение, а демократия его обостряет.
+  rejected: [предпочтение времени, временна́я преференция]
+  where: [the-dark-enlightenment-part-1]
+
+- id: sovereignty
+  en: Sovereignty; sovereign; sovereign power
+  ru: суверенитет; суверен; суверенная власть
+  kind: translated
+  status: adjacent
+  tip: >-
+    высшая власть, над которой нет другой власти
+  definition: >-
+    Высшая власть, над которой нет другой власти. Исходное для неореакции гоббсовское положение:
+    суверенитет нельзя ни упразднить, ни разделить, ни ограничить — можно только решить, кому он
+    принадлежит.
+  where: [the-dark-enlightenment-part-1]
+
+- id: private-law-society
+  en: Private law society
+  ru: общество частного права
+  kind: translated
+  status: translator
+  author: Ханс-Херман Хоппе
+  tip: >-
+    частное право и защита без государства
+  definition: >-
+    Анархо-капиталистический идеал Хоппе: порядок, в котором право и защиту предоставляют
+    конкурирующие частные агентства, а государства нет.
+  where: [the-dark-enlightenment-part-1]
+
+- id: modernity
+  en: Modernity
+  ru: модерн
+  kind: translated
+  status: adjacent
+  tip: >-
+    эпоха, начатая Просвещением, и её устройство
+  definition: >-
+    Эпоха, начатая Просвещением, и её устройство. Переводится как «модерн» (не «современность»),
+    как принято в русской философской литературе.
+  rejected: [современность, модерность]
+  where: [the-dark-enlightenment-part-1]
+
+- id: patchwork
+  en: Patchwork
+  ru: Патчворк
+  kind: translated
+  status: established
+  decided: true
+  tip: мир из множества небольших суверенных государств-корпораций, конкурирующих за жителей
+  author: Менциус Молдбаг
+  definition: >-
+    Мир из множества небольших суверенных государств-корпораций, конкурирующих за жителей.
+    В сборнике слово встречается всего дважды.
+  rejected: [Лоскутное одеяло]
+  source: >-
+    «Патчворк» — принятое русское название (решение владельца перевода). В книжной литературе
+    встречается и производное «лоскутный суверенитет»
+    (<a href="https://books.yandex.ru/books/uqEstuSb/read-online">Д. Герасимов</a>).
+  where: []
+
+- id: degenerative-ratchet
+  en: Degenerative ratchet
+  ru: дегенеративный храповик
+  kind: translated
+  status: established
+  author: Ник Ланд
+  tip: >-
+    демократия сдвигается только к расширению государства
+  definition: >-
+    Механизм, при котором демократическая политика может сдвигаться только в одну сторону —
+    к расширению государства и перераспределения, — а обратный ход невозможен.
+  source: >-
+    Так в <a href="https://vk.ru/@technocom_group-chto-takoe-sobor">русскоязычном обзоре</a>.
+  where: ["The Dark Enlightenment, Part 2"]
+
+- id: red-pill
+  en: Red pill
+  ru: красная таблетка
+  kind: translated
+  status: adjacent
+  tip: >-
+    отказ от общепринятой картины мира
+  definition: >-
+    Образ из «Матрицы»: добровольный отказ от общепринятой картины мира. Название одного из
+    разделов сборника.
+  where: ["An Open Letter to Open-Minded Progressives"]
+
+- id: trichotomy
+  en: Trichotomy
+  ru: Трихотомия
+  kind: translated
+  status: translator
+  author: Spandrell; развита Ландом
+  tip: >-
+    деление неореакции на три ветви
+  definition: >-
+    Деление неореакции на три ветви: религиозно-традиционалистскую (theonomists — теономисты),
+    этнонационалистскую (ethno-nationalists) и технокоммерческую (techno-commercialists —
+    технокоммерциалисты).
+  where: ["Trichotomy"]
+
+- id: hbd
+  en: HBD, human biodiversity
+  ru: HBD, «биоразнообразие человека»
+  kind: translated
+  status: translator
+  tip: >-
+    наследственная основа групповых различий
+  definition: >-
+    Самоназвание круга авторов, утверждающих, что групповые различия между людьми имеют
+    наследственную основу. Сокращение остаётся латиницей, расшифровка даётся по-русски.
+  where: []
+
+- id: castes
+  en: Brahmin, Vaisya, Dalit
+  ru: брахманы, вайшьи, далиты
+  kind: translated
+  status: adjacent
+  author: Менциус Молдбаг
+  tip: >-
+    «касты» американского общества у Молдбага
+  definition: >-
+    Названия «каст» американского общества у Молдбага, заимствованные из индийской варновой
+    системы: брахманы — образованный класс, вайшьи — средний класс, далиты — низы.
+  where: ["An Open Letter to Open-Minded Progressives"]
+
+- id: orwell-parties
+  en: Inner Party, Outer Party
+  ru: Внутренняя партия, Внешняя партия
+  kind: translated
+  status: adjacent
+  decided: true
+  author: Джордж Оруэлл; у Молдбага — о двух американских партиях
+  tip: >-
+    Внутренняя и Внешняя партии из «1984»
+  definition: >-
+    Термины из «1984». Молдбаг называет Внутренней партией демократов (партию самого Собора),
+    Внешней — республиканцев (допущенную, но бессильную оппозицию).
+  where: ["An Open Letter to Open-Minded Progressives"]
+
+- id: receiver
+  en: Receiver
+  ru: Управляющий
+  kind: translated
+  status: translator
+  decided: true
+  author: Менциус Молдбаг
+  tip: >-
+    временный управляющий обанкротившимся государством
+  definition: >-
+    Лицо, которому при «суверенном банкротстве» государства временно передаётся вся полнота
+    власти для его реорганизации. В праве о банкротстве receiver — конкурсный управляющий.
+  where: ["An Open Letter to Open-Minded Progressives, Part 10"]
+
+- id: polygon
+  en: Polygon, Apparat
+  ru: Polygon, Аппарат
+  kind: latin
+  status: latin
+  decided: true
+  tip: у Молдбага — сеть институтов, составляющих действительную власть
+  author: Менциус Молдбаг
+  definition: >-
+    Название, которое Молдбаг даёт совокупности институтов действительной власти: постоянной
+    гражданской службе вместе с официальной печатью и НКО (в части 8 также называется «Аппаратом»).
+  note: Транслитерация Polygon исключена — по-русски «полигон» означает испытательную площадку.
+  where: ["An Open Letter to Open-Minded Progressives"]
+
+- id: demotism
+  en: Demotism; demotist, post-demotist
+  ru: демотизм; демотистский, постдемотистский
+  kind: translated
+  status: established
+  decided: true
+  tip: правление «от имени народа»; у Молдбага объединяет демократию, коммунизм и фашизм
+  author: Менциус Молдбаг
+  definition: >-
+    Всякое правление, обосновывающее себя волей народа. В это понятие Молдбаг включает и
+    демократию, и коммунизм, и фашизм.
+  source: Транслитерация принята в русскоязычном кругу читателей неореакции (решение владельца перевода).
+  where: [the-dark-enlightenment-part-1]
+
+- id: gov-corp
+  en: gov-corp
+  ru: gov-corp
+  kind: latin
+  status: latin
+  tip: государство-корпорация, которым владеют акционеры
+  author: Ник Ланд
+  definition: >-
+    Сокращение Ланда для государства, превращённого в акционерную корпорацию по
+    неокамералистскому проекту Молдбага.
+  where: [the-dark-enlightenment-part-1]
+
+- id: thede
+  en: thede; elthede
+  ru: thede
+  kind: latin
+  status: latin
+  tip: группа, с которой человек себя отождествляет; «свои»; elthede — чужая группа
+  author: nydwracu
+  definition: >-
+    Группа, к которой человек себя относит и которой лоялен; elthede — чужая группа.
+    Слово возрождено из древнеанглийского, поэтому thede и elthede остаются латиницей.
+  where: ["An Introduction to Group Dynamics"]
+
+- id: gnon
+  en: Gnon
+  ru: Gnon
+  kind: latin
+  status: latin
+  tip: «Бог Природы или Природа» — сокращение Nature or Nature's God, прочитанное наоборот
+  author: Ник Ланд
+  definition: >-
+    Условное имя для того, что устанавливает законы реальности независимо от того, считать ли
+    это Богом или природой.
+  where: []
+
+- id: horrorism
+  en: Horrorism
+  ru: хорроризм
+  kind: translated
+  status: translator
+  decided: true
+  tip: неологизм Ланда; название одного из эссе сборника
+  author: Ник Ланд
+  definition: >-
+    У Ланда — стратегия, которая приводит противника в ужас сознанием того, что
+    прогрессистская «праксис» обречена, вместо терроризирования его врагов.
+  note: Принято — «хорроризм».
+  where: ["Horrorism"]
+
+- id: nu-reaction
+  en: nu-reaction
+  ru: nu-reaction
+  kind: latin
+  status: latin
+  tip: ещё одно название неореакции
+  definition: Сетевой синоним слова «неореакция».
+  where: [introduction-to-the-neoreaction]
+
+- id: schelling-point
+  en: Schelling point
+  ru: точка Шеллинга
+  kind: translated
+  status: adjacent
+  author: Томас Шеллинг
+  tip: >-
+    решение, на котором сходятся без сговора
+  definition: >-
+    Решение, на котором люди сходятся без сговора, потому что оно кажется естественным или
+    заметным.
+  rejected: [фокальная точка]
+  where: []
+
+- id: dunbar-number
+  en: Dunbar's number
+  ru: число Данбара
+  kind: translated
+  status: adjacent
+  author: Робин Данбар
+  tip: >-
+    предел устойчивых личных связей
+  definition: Предел числа устойчивых личных связей, которые способен поддерживать человек.
+  where: ["Clausewitz, Lenin, Robin Dunbar"]
+
+- id: signaling
+  en: Signaling
+  ru: сигнализирование
+  kind: translated
+  status: translator
+  tip: >-
+    показ принадлежности, статуса или добродетели
+  definition: >-
+    Поведение, цель которого — показать другим свою принадлежность, статус или добродетель.
+  rejected: [сигналинг, подача сигналов]
+  where: ["Wittgenstein, Ideology, and Signaling"]
+
+- id: palingenesis
+  en: Palingenesis
+  ru: палингенез
+  kind: translated
+  status: adjacent
+  author: в политической теории — Роджер Гриффин
+  tip: >-
+    возрождение общества через обновление
+  definition: Возрождение общества через обновление; ключевое понятие теории фашизма у Гриффина.
+  where: ["Transhumanism and Palingenesis"]
+
+- id: memeplex
+  en: Memeplex
+  ru: мемплекс
+  kind: translated
+  status: adjacent
+  tip: >-
+    комплекс взаимно поддерживающих идей-мемов
+  definition: Комплекс взаимно поддерживающих друг друга идей-мемов.
+  where: []
+
+- id: cognitive-miser
+  en: Cognitive miser
+  ru: когнитивный скупец
+  kind: translated
+  status: adjacent
+  tip: >-
+    человек, экономящий умственные усилия
+  definition: >-
+    Представление о человеке как о существе, экономящем умственные усилия и предпочитающем
+    простые суждения.
+  where: ["Conservatism and the Cognitive Miser"]
+
+- id: manufactured-consent
+  en: Manufactured consent
+  ru: производство согласия
+  kind: translated
+  status: adjacent
+  author: Уолтер Липпман; Эдвард Херман и Ноам Хомский
+  tip: >-
+    формирование согласия через СМИ
+  definition: Формирование общественного согласия средствами массовой информации.
+  where: ["The Cathedral and the Bizarre"]
+
+- id: reset
+  en: Reset; restoration; soft reset, hard reset
+  ru: перезагрузка; реставрация; мягкая перезагрузка, жёсткая перезагрузка
+  kind: translated
+  status: translator
+  author: Менциус Молдбаг
+  tip: >-
+    полная замена режима без революции
+  definition: >-
+    У Молдбага — полная замена действующего режима без революции: «перезагрузка — не революция».
+    В части 9 «Открытого письма» различаются мягкая перезагрузка (отделение образования и печати от
+    государства) и жёсткая перезагрузка (национализация и ликвидация институтов Собора).
+  where: ["An Open Letter to Open-Minded Progressives, Part 8", "An Open Letter to Open-Minded Progressives, Part 9"]
+
+- id: deep-heritage
+  en: Deep heritage
+  ru: глубинное наследие
+  kind: translated
+  status: translator
+  tip: >-
+    унаследованные обычаи, нормы и склонности
+  definition: >-
+    Унаследованные обычаи, нормы и склонности, которые сложились без чьего-либо замысла и, по
+    мнению неореакционеров, определяют общественные исходы сильнее, чем идеология.
+  where: [the-reactionary-consensus, trichotomy]
+
+- id: realism
+  en: Race realism, sex realism
+  ru: расовый реализм, половой реализм
+  kind: translated
+  status: translator
+  tip: >-
+    расовые и половые различия реальны и значимы
+  definition: >-
+    Самоназвание позиций, утверждающих, что расовые и половые различия реальны и значимы для
+    устройства общества.
+  where: [the-reactionary-consensus, what-unites-neoreaction]
+
+- id: reactosphere
+  en: Reactosphere
+  ru: реактосфера
+  kind: translated
+  status: translator
+  decided: true
+  tip: >-
+    совокупность реакционных и неореакционных блогов
+  definition: Совокупность реакционных и неореакционных блогов.
+  note: Калька по образцу «блогосферы». Подтвердите или замените.
+  where: [the-reactionary-consensus]
+
+- id: cathedralize
+  en: to Cathedralize
+  ru: соборизировать
+  kind: translated
+  status: translator
+  decided: true
+  author: Nick B. Steves
+  tip: >-
+    поглотить идею Собором и обезвредить её
+  definition: Поглотить идею Собором и тем самым обезвредить её.
+  note: >-
+    Окказиональный глагол от Cathedral; латиницей в русской фразе он не склоняется, поэтому дан
+    по-русски. Варианты: «особорить», «поглотить Собором».
+  where: [the-reactionary-consensus]
+
+- id: manosphere
+  en: Manosphere
+  ru: маносфера
+  kind: translated
+  status: translator
+  tip: >-
+    блоги о мужских интересах и критике феминизма
+  definition: >-
+    Сеть блогов и форумов о мужских интересах, отношениях полов и критике феминизма; одна из
+    сред, из которых выросла неореакция.
+  where: [what-unites-neoreaction]
+
+- id: trad-con
+  en: Trad-con
+  ru: традкон
+  kind: translated
+  status: translator
+  decided: true
+  tip: >-
+    традиционный консерватор
+  definition: Сокращение от traditional conservative — традиционный консерватор.
+  note: Принято — «традкон».
+  where: [what-unites-neoreaction]
+
+- id: whiteopia
+  en: Whiteopia
+  ru: уайтопия
+  kind: translated
+  status: translator
+  decided: true
+  tip: >-
+    воображаемое целиком белое национальное государство
+  definition: Воображаемое целиком белое национальное государство.
+  note: Принято — «уайтопия».
+  where: [what-unites-neoreaction]
+
+- id: political-formula
+  en: Political formula
+  ru: политическая формула
+  kind: translated
+  status: adjacent
+  author: Гаэтано Моска
+  tip: >-
+    верование, обосновывающее власть правящего класса
+  definition: Идея или верование, которым правящий класс обосновывает своё право на власть.
+  where: [reactionary-unity]
+
+- id: organic-state
+  en: Organic State
+  ru: органическое Государство
+  kind: translated
+  status: translator
+  author: Юлиус Эвола
+  tip: >-
+    иерархическое государство дифференцированных личностей
+  definition: >-
+    Иерархически упорядоченное государство, в основе которого — дифференцированные личности, а не
+    уравненные индивиды; у Эволы противопоставлено и либеральному, и тоталитарному государству.
+  where: [premises-of-neoreactionary-thought, oaks-vs-sandboxes]
+
+- id: in-group
+  en: In-group, out-group
+  ru: своя группа, чужая группа
+  kind: translated
+  status: translator
+  tip: >-
+    своя группа и все прочие
+  definition: Группа, к которой человек себя относит, и все прочие.
+  rejected: [ин-группа и аут-группа]
+  where: [oaks-vs-sandboxes]
+
+- id: orwell-newspeak
+  en: Thoughtcrime, plus-good (Newspeak)
+  ru: мыслепреступление, плюсхороший
+  kind: translated
+  status: adjacent
+  author: Джордж Оруэлл
+  tip: >-
+    слова новояза из «1984»
+  definition: >-
+    Слова новояза из «1984», которыми Ланд описывает современную идеологическую цензуру. Даны по
+    русскому переводу романа.
+  where: [the-dark-enlightenment-part-2, the-dark-enlightenment-part-4]
+
+- id: fraternism
+  en: Fraternism
+  ru: фратернизм
+  kind: translated
+  status: translator
+  decided: true
+  author: Менциус Молдбаг
+  tip: >-
+    вера в одинаковый врождённый потенциал всех людей
+  definition: >-
+    Убеждение, что все люди рождаются с одинаковым потенциалом умственного развития; у Молдбага —
+    недоказанный догмат Универсализма.
+  note: Принято — «фратернизм».
+  where: [the-dark-enlightenment-part-2]
+
+- id: white-flight
+  en: White flight
+  ru: бегство белых
+  kind: translated
+  status: adjacent
+  tip: >-
+    массовый переезд белых из городских центров в пригороды
+  definition: >-
+    Массовый переезд белых жителей из городских центров в пригороды. У Ланда — дополитическая
+    форма выхода: «сплошной выход и никакого голоса».
+  where: [the-dark-enlightenment-part-4a, the-dark-enlightenment-part-4c]
+
+- id: cracker-factory
+  en: Cracker Factory
+  ru: Cracker Factory
+  kind: latin
+  status: latin
+  decided: true
+  tip: cracker — пренебрежительное прозвище белых южан-бедняков; cracker factory — ещё и «психушка»
+  author: Ник Ланд
+  definition: >-
+    Название, которое Ланд даёт навязанному правым «единству»: образу белого расиста-южанина, в
+    который Собор загоняет всякое стремление к выходу. Лозунг над воротами — «бегство — это расизм».
+  note: >-
+    Принято: оставить латиницей, игра слов объясняется в подсказке.
+  where: [the-dark-enlightenment-part-4c]
+
+- id: bionic-horizon
+  en: Bionic horizon
+  ru: бионический горизонт
+  kind: translated
+  status: translator
+  author: Ник Ланд
+  tip: >-
+    порог слияния природы и технологии
+  definition: >-
+    Порог окончательного слияния природы и культуры, на котором популяция становится неотличимой
+    от своей технологии: человек превращается в «технопластичное» существо, переделывающее
+    собственный геном.
+  where: [the-dark-enlightenment-part-4f]
+
+- id: demosclerosis
+  en: Demosclerosis
+  ru: демосклероз
+  kind: translated
+  status: translator
+  author: Джонатан Рауч
+  tip: >-
+    захват продукта группами особых интересов
+  definition: >-
+    Постепенный захват экономического продукта группами особых интересов, получившими власть
+    через демократию; у Ланда — отрицательная составляющая модерна.
+  where: [the-dark-enlightenment-part-4e]
+
+- id: sssm
+  en: Standard Social Science Model (SSSM), blank slate theory
+  ru: Стандартная социально-научная модель (СССМ), «теория чистого листа»
+  kind: translated
+  status: adjacent
+  tip: >-
+    человек определяется культурой, а не наследственностью
+  definition: >-
+    Убеждение, что всё значимое в человеке определяется культурой и воспитанием, а не
+    наследственностью; по Ланду — центральный догмат Собора.
+  where: [the-dark-enlightenment-part-4f]
+
+- id: townies
+  en: Townies
+  ru: тауни
+  kind: latin
+  status: translator
+  decided: true
+  tip: «местные» — жители университетского города, не связанные с университетом; у Молдбага — американцы «красных штатов», они же вайшьи
+  author: Менциус Молдбаг
+  definition: >-
+    Название, которым Молдбаг в «Открытом письме» заменяет прежнее «вайшьи»: племя американцев
+    «красных штатов», естественный противник брахманов. В студенческом жаргоне townie — местный
+    житель университетского города, не имеющий отношения к университету.
+  note: Принято — «тауни».
+  where: ["An Open Letter to Open-Minded Progressives, Part 1"]
+
+- id: la-wik
+  en: La Wik
+  ru: La Wik
+  kind: latin
+  status: latin
+  decided: true
+  tip: шутливое прозвище Википедии у Молдбага
+  author: Менциус Молдбаг
+  definition: >-
+    Шутливое прозвище Википедии, которым Молдбаг пользуется всякий раз, когда её цитирует.
+  note: >-
+    Оставлено латиницей до согласования. Варианты: «Ла Вик», «Вики».
+  where: ["An Open Letter to Open-Minded Progressives, Part 1"]
+
+- id: muppet-state
+  en: muppet state
+  ru: маппет-государство
+  kind: translated
+  status: translator
+  decided: true
+  tip: "игра слов с puppet state («марионеточное государство») — режим, который выглядит независимым убедительнее обычной марионетки"
+  author: Менциус Молдбаг
+  definition: >-
+    Постколониальный режим после 1945 года: с виду независимый и нередко враждебный своим
+    покровителям, на деле зависимый от них деньгами и властью. Слово образовано от puppet state
+    («марионеточное государство») и «Маппетов».
+  note: >-
+    На согласование. Варианты: «маппет-режим», «государство-маппет», оставить muppet state латиницей.
+  where: ["An Open Letter to Open-Minded Progressives, Part 2"]
+
+- id: tranzi
+  en: tranzi
+  ru: транзи
+  kind: translated
+  status: translator
+  decided: true
+  tip: сокращение от transnational progressive — транснациональный бюрократ
+  definition: >-
+    Жаргонное сокращение от transnational progressive («транснациональный прогрессист»):
+    сотрудник международных организаций и НКО, транснациональный бюрократ.
+  note: Принято — «транзи».
+  where: ["An Open Letter to Open-Minded Progressives, Part 2"]
+
+- id: w-force
+  en: W-force
+  ru: W-сила
+  kind: translated
+  status: translator
+  tip: "W — от Whig: загадочная сила, которая веками сдвигает политику влево"
+  author: Менциус Молдбаг
+  definition: >-
+    Условное название, которое Молдбаг даёт силе, из-за которой в западной истории последних
+    столетий реакционеры обычно проигрывают, а прогрессисты выигрывают. W — от Whig («виг»).
+    Докинз называет то же явление Zeitgeist, богословы — Провидением, марксисты — диалектическим
+    материализмом.
+  where: ["An Open Letter to Open-Minded Progressives, Part 3"]
+
+- id: johnson-hypothesis
+  en: Dr. Johnson's hypothesis
+  ru: гипотеза доктора Джонсона
+  kind: translated
+  status: translator
+  tip: "по остроте Сэмюэла Джонсона «первым вигом был Дьявол»"
+  author: Менциус Молдбаг
+  definition: >-
+    Положение, названное по остроте Сэмюэла Джонсона «первым вигом был Дьявол»: все принципы
+    вигов, то есть прогрессистов, даже самые строгие и благородные, согласуются с целью захвата
+    власти.
+  where: ["An Open Letter to Open-Minded Progressives, Part 4"]
+
+- id: society-types
+  en: type 1, type 2, type 3 society; loyal society, consensus society, open society
+  ru: общество типа 1; общество типа 2; общество типа 3; лояльное общество; общество консенсуса; открытое общество
+  kind: translated
+  status: translator
+  tip: "классификация Молдбага по отношению между мнением и властью: тип 1 — лояльное, тип 2 — консенсуса, тип 3 — открытое"
+  author: Менциус Молдбаг
+  definition: >-
+    Три типа цивилизованных обществ по отношению между мнением и властью. Тип 1, лояльное
+    общество: мысли координирует государство. Тип 2, общество консенсуса: печать и университеты
+    управляют государством, координация спонтанна. Тип 3, открытое общество (термин Карла
+    Поппера): мысли состязаются по сходству с реальностью.
+  where: ["An Open Letter to Open-Minded Progressives, Part 4"]
+
+- id: synopsis
+  en: Synopsis; synoptic
+  ru: Синопсис; синоптический
+  kind: translated
+  status: translator
+  tip: "единая официальная картина мира; с прописной — общепринятая картина мира Запада после 1945 года, которую производит Собор"
+  author: Менциус Молдбаг
+  definition: >-
+    Синопсис — единый взгляд на мир, одна официальная история, которой держатся информационные
+    органы общества. С прописной буквы — общепринятый («мейнстримный») синопсис Запада после
+    1945 года; совокупность институтов, которые его производят и распространяют, Молдбаг
+    называет Собором.
+  where: ["An Open Letter to Open-Minded Progressives, Part 4"]
+
+- id: spontaneous-coordination
+  en: spontaneous coordination
+  ru: спонтанная координация
+  kind: translated
+  status: translator
+  tip: "согласованность мнений без координирующего центра — «Gleichschaltung без Геббельса»"
+  author: Менциус Молдбаг
+  definition: >-
+    Отличительное явление общества типа 2: официальная информационная система выдаёт единый
+    Синопсис, не подчиняясь никакой центральной власти или институту.
+  where: ["An Open Letter to Open-Minded Progressives, Part 4"]
+
+- id: power-distortion
+  en: coercive power distortion, attractive power distortion
+  ru: принудительное искажение властью, искажение притяжением власти
+  kind: translated
+  status: translator
+  decided: true
+  tip: "искажение ландшафта идей властью: в типе 1 государство принуждает, в типе 2 идеи отбираются по пригодности служить знаменем коалиции"
+  author: Менциус Молдбаг
+  definition: >-
+    Патологии обществ типа 1 и типа 2. В первом случае государство искусственно продвигает
+    одни идеи и подавляет другие. Во втором принуждения нет, но идеи отбираются по способности
+    служить знаменем, вокруг которого организуется борющаяся за власть коалиция.
+  note: Принято — «искажение притяжением власти».
+  where: ["An Open Letter to Open-Minded Progressives, Part 4"]
+
+- id: counter-ultra-american
+  en: counter-American, ultra-American
+  ru: контрамериканский, ультраамериканский; контрамериканизм, ультраамериканизм
+  kind: translated
+  status: translator
+  tip: "два вида антиамериканизма: контрамериканский отвергает американскую политическую теорию, ультраамериканский упрекает Америку в том, что она ей не соответствует"
+  author: Менциус Молдбаг
+  definition: >-
+    Две половины, на которые Молдбаг расщепляет слово «антиамериканский». Контрамериканизм
+    сопротивляется американской политической теории (британская неприязнь XIX века).
+    Ультраамериканизм принимает её настолько полно, что упрекает Америку в отступлении от
+    собственных принципов (неприязнь 1960-х годов и позднее).
+  where: ["An Open Letter to Open-Minded Progressives, Part 5"]
+
+- id: antimilitarism
+  en: antimilitarism
+  ru: антимилитаризм
+  kind: translated
+  status: translator
+  tip: "у Молдбага — тенденция виговской политики, которая помогает повстанцам, противодействуя их военным противникам"
+  author: Менциус Молдбаг
+  definition: >-
+    Тенденция в виговской (прогрессистской) политике, которая помогает «вооружённой борьбе»,
+    противодействуя её противникам: военной некомпетентностью, капитуляцией гражданских властей
+    или изменением правил войны. Вместе с повстанческим насилием образует петлю обратной связи.
+  where: ["An Open Letter to Open-Minded Progressives, Part 5"]
+
+- id: sovereign-corporation
+  en: sovereign corporation
+  ru: суверенная корпорация
+  kind: translated
+  status: translator
+  tip: "определение государства у Молдбага: корпорация, над властью которой на её территории нет высшей власти"
+  author: Менциус Молдбаг
+  definition: >-
+    Определение правительства у Молдбага. Оно суверенно, потому что его контроль над территорией
+    не подчинён никакой высшей власти, и оно корпорация, потому что обладает единой
+    институциональной идентичностью.
+  where: ["An Open Letter to Open-Minded Progressives, Part 6"]
+
+- id: cdcc
+  en: cryptographic decision and command chain (CDCC)
+  ru: криптографическая цепь принятия решений и командования (CDCC)
+  kind: translated
+  status: translator
+  decided: true
+  tip: "у Молдбага — сквозная криптографическая защита суверенных решений и приказов: оружие не работает без кода"
+  author: Менциус Молдбаг
+  definition: >-
+    Механизм, на котором у Молдбага держится защищённость неокамералистского государства: цепь
+    принятия решений и командования от контролёров до последней единицы оружия защищена
+    криптографией военного уровня, так что оружие нелояльных частей не действует.
+  note: >-
+    На согласование. Аббревиатура оставлена латиницей; вариант — «криптографическая цепочка
+    решений и команд».
+  where: ["An Open Letter to Open-Minded Progressives, Part 6"]
+
+- id: unprincipled-exception
+  en: unprincipled exception
+  ru: беспринципное исключение
+  kind: translated
+  status: translator
+  tip: "термин Ларри Остера: мера, нарушающая принцип, которого держится тот, кто её проводит, но не признаваемая таким нарушением"
+  author: Ларри Остер
+  definition: >-
+    Термин Ларри Остера, которым пользуется Молдбаг: мера, которая нарушает некий абсолютный
+    этический принцип самого проводящего её, но открыто таким нарушением не признаётся.
+    Пример Молдбага — различие «американцев» и «мексиканцев» по месту рождения при осуждении
+    расизма.
+  where: ["An Open Letter to Open-Minded Progressives, Part 7"]
+
+- id: guided-popular-sovereignty
+  en: guided popular sovereignty
+  ru: управляемый народный суверенитет
+  kind: translated
+  status: translator
+  tip: "у Молдбага — устройство современного режима: народное мнение непогрешимо, когда соглашается с Собором, а когда сопротивляется — нуждается в просвещении"
+  author: Менциус Молдбаг
+  definition: >-
+    Название, которое Молдбаг даёт политической формуле современного режима: когда народное мнение
+    и Собор согласны, их общее суждение считается непогрешимым, а когда публика упорствует —
+    требуется дополнительное просвещение.
+  where: ["An Open Letter to Open-Minded Progressives, Part 8"]
+
+- id: atheocracy
+  en: atheocracy; progressive atheocracy
+  ru: атеократия; прогрессистская атеократия
+  kind: translated
+  status: translator
+  tip: "у Молдбага — правление, основанное на официальной «арелигии» (прогрессивизме), по аналогии с теократией"
+  author: Менциус Молдбаг
+  definition: >-
+    Система правления, основанная на официальной «арелигии» (традиции без бога) — прогрессивизме,
+    поддерживаемой и распространяемой Собором.
+  where: ["An Open Letter to Open-Minded Progressives, Part 9"]
+
+- id: hnu
+  en: human neurological uniformity (HNU)
+  ru: неврологическое единообразие человека (НЕЧ)
+  kind: translated
+  status: translator
+  tip: "у Молдбага — догмат Собора о статистическом единообразии человеческого мозга во всех живущих популяциях"
+  author: Менциус Молдбаг
+  definition: >-
+    Убеждение в статистическом единообразии человеческого мозга во всех ныне живущих популяциях;
+    по Молдбагу — центральный догмат Собора, унаследованный от квакерского учения о «внутреннем
+    свете».
+  where: ["An Open Letter to Open-Minded Progressives, Part 9"]
+
+- id: sovereign-bankruptcy
+  en: sovereign bankruptcy
+  ru: суверенное банкротство
+  kind: translated
+  status: translator
+  tip: "у Молдбага — модель реставрации как корпоративного банкротства суверенного государства с реструктуризацией"
+  author: Менциус Молдбаг
+  definition: >-
+    Модель реставрации у Молдбага: поскольку государство есть суверенная корпорация, его
+    финансовое, моральное и интеллектуальное банкротство преодолевается по правилам корпоративной
+    реструктуризации с временной передачей всей полноты власти Управляющему (Receiver).
+  where: ["An Open Letter to Open-Minded Progressives, Part 10"]
+
+- id: nomos
+  en: nomos; pronomian, antinomian; pronomism, antinomianism
+  ru: номос; прономист, антиномист; прономизм, антиномизм
+  kind: translated
+  status: translator
+  tip: "у Молдбага — естественная структура формальных обещаний, собственности и защиты; прономизм (правые) поддерживает номос, антиномизм (левые) разрушает его"
+  author: Менциус Молдбаг
+  definition: >-
+    Номос — естественная структура формальных обещаний, соглашений, собственности и иерархии защиты,
+    вокруг которой люди выстраивают свою жизнь. Прономист (сторонник правого принципа) поддерживает
+    номос; антиномист (сторонник левого принципа) стремится подорвать или разрушить его.
+  where: ["An Open Letter to Open-Minded Progressives, Part 11"]
+
+- id: unauthority
+  en: unauthority; undomain
+  ru: самовластие; вотчина
+  kind: translated
+  status: translator
+  tip: "у Молдбага — верхний уровень иерархии защиты, над которым нет защитника; вотчина — его исключительное земельное владение"
+  author: Менциус Молдбаг
+  definition: >-
+    Самовластие — единица на верхнем уровне иерархии защиты, у которой нет защитника, кроме
+    себя самой; в земных понятиях — суверен. Вотчина — участок земли, над которым самовластие
+    сохраняет исключительный контроль. Английское unauthority образовано от authority с отрицанием.
+  where: ["An Open Letter to Open-Minded Progressives, Part 11"]
+
+- id: iron-mouse
+  en: Iron Mouse
+  ru: Железная Мышь
+  kind: translated
+  status: translator
+  tip: "в мысленном эксперименте Молдбага — оружие урплатских джедаев, которым можно навсегда решить спор М и К"
+  author: Менциус Молдбаг
+  definition: >-
+    Оружие урплатских джедаев из мысленного эксперимента Молдбага о планете Урплат; владеть им
+    могут только рассказчик и читатель вместе, и оно позволяет навсегда покончить с конфликтом
+    принципов М и К.
+  where: ["An Open Letter to Open-Minded Progressives, Part 11"]
+
+- id: jeunesse-doree
+  en: jeunesse dorée
+  ru: jeunesse dorée
+  kind: latin
+  status: latin
+  tip: «золотая молодёжь»; у Молдбага — молодые люди, занятые в некоммерческих организациях
+  definition: Золотая молодёжь; в тексте оставлено по-французски.
+  where: ["An Open Letter to Open-Minded Progressives, Part 11"]
+
+- id: rassenkunde
+  en: Rassenkunde
+  ru: расология
+  kind: translated
+  status: adjacent
+  tip: «наука о расах» — нацистская псевдодисциплина; у Молдбага — сравнение с изучением евреев
+  definition: >-
+    Нацистская псевдонаучная дисциплина «наука о расах». У Молдбага — сравнение с тем, как иные
+    учёные изучают объект своей неприязни.
+  where: ["An Open Letter to Open-Minded Progressives, Part 12"]
+
+- id: no-foreign-policy
+  en: no foreign policy
+  ru: никакой внешней политики
+  kind: translated
+  status: translator
+  tip: "у Молдбага — требование полного прекращения международных отношений, гарантий безопасности, помощи и массовой иммиграции"
+  author: Менциус Молдбаг
+  definition: >-
+    Лозунг Молдбага: полное прекращение международных отношений, гарантий безопасности, иностранной
+    помощи и массовой иммиграции с возвратом к нейтралитету XIX века.
+  where: ["An Open Letter to Open-Minded Progressives, Part 14"]
+
+- id: no-racial-policy
+  en: no racial policy
+  ru: никакой расовой политики
+  kind: translated
+  status: translator
+  tip: "у Молдбага — требование, чтобы правительство вовсе не обращало внимания на расу"
+  author: Менциус Молдбаг
+  definition: Требование, чтобы правительство не принимало во внимание расу ни в каком вопросе.
+  where: ["An Open Letter to Open-Minded Progressives, Part 14"]
+
+- id: separation-of-education-and-state
+  en: separation of education and state
+  ru: отделение образования от государства
+  kind: translated
+  status: translator
+  tip: "у Молдбага — распространение принципа отделения церкви от государства на школы, университеты и печать"
+  author: Менциус Молдбаг
+  definition: >-
+    Распространение принципа отделения церкви от государства на все формы наставления — школы,
+    университеты и печать: государство не должно программировать своих граждан.
+  where: ["An Open Letter to Open-Minded Progressives, Part 9", "An Open Letter to Open-Minded Progressives, Part 14"]
+
+# --- Новые термины Anarcho Papist ---
+- id: anarcho-papism
+  en: "Anarcho-Papism"
+  ru: "анархо-папизм"
+  kind: translated
+  status: translator
+  tip: "Авторское сочетание ортодоксального католицизма («папизм») и последовательного либертарианства («анархизм»)."
+  definition: "Авторское сочетание ортодоксального католицизма («папизм») и последовательного либертарианства («анархизм»). Не теократия и не анархия в обыденном смысле: государство отрицается, но церковь, семья и добровольные институты признаются опорами порядка."
+  where: ["the-anarcho-papist-manifesto"]
+
+- id: papism
+  en: "Papism"
+  ru: "папизм"
+  kind: translated
+  status: translator
+  tip: "У автора — ортодоксальный католицизм."
+  definition: "У автора — ортодоксальный католицизм. Обычно слово бранное; здесь переосмыслено как положительное самоназвание и противопоставлено «прогрессистскому» католицизму."
+  where: ["the-anarcho-papist-manifesto"]
+
+- id: anarcho-papist
+  en: "Anarcho Papist"
+  ru: "анархо-папист"
+  kind: translated
+  status: translator
+  tip: "Самоназвание автора и блога: католик-анархист."
+  definition: "Самоназвание автора и блога: католик-анархист. В тексте — «анархо-папист», название блога — «Анархо-папист»."
+  where: ["the-anarcho-papist-manifesto"]
+
+- id: amtheomusings
+  en: "Amtheomusings"
+  ru: "Amtheomusings"
+  kind: latin
+  status: latin
+  tip: "Прежний блог автора, на который он ссылается в первом манифесте."
+  definition: "Прежний блог автора, на который он ссылается в первом манифесте. Оставить латиницей, пояснение — в сноске глоссария."
+  where: ["the-anarcho-papist-manifesto"]
+
+- id: rational-libertarianism
+  en: "rational libertarianism"
+  ru: "рациональное либертарианство"
+  kind: translated
+  status: translator
+  tip: "Авторское название анархизма: либертарианство, обоснованное разумом и естественным законом, а не только традицией или договором."
+  definition: "Авторское название анархизма: либертарианство, обоснованное разумом и естественным законом, а не только традицией или договором."
+  where: ["the-anarcho-papist-manifesto"]
+
+- id: animperium
+  en: "animperium"
+  ru: "анимперий"
+  kind: latin
+  status: review
+  tip: "Авторский латинский неологизм (an- + imperium): отсутствие империи/государства, «безимперие»."
+  definition: "Авторский латинский неологизм (an- + imperium): отсутствие империи/государства, «безимперие». В названии «Apologia pro Animperium Sua» лучше оставить латиницей и объяснить в глоссарии."
+  where: ["apologia-pro-animperium-sua"]
+
+- id: hylomorphism
+  en: "hylomorphism"
+  ru: "гилеморфизм"
+  kind: translated
+  status: established
+  tip: "Учение о форме и материи, идущее от Аристотеля и схоластики."
+  definition: "Учение о форме и материи, идущее от Аристотеля и схоластики. У автора — теория страт: каждая субстанция есть соединение формы и материи, а эмерджентность есть «формальное нисхождение»."
+  where: ["a-hylomorphic-theory-of-everything"]
+
+- id: hylomorphic
+  en: "hylomorphic"
+  ru: "гилеморфный"
+  kind: translated
+  status: translator
+  tip: "Относящийся к гилеморфизму, к соединению формы и материи."
+  definition: "Относящийся к гилеморфизму, к соединению формы и материи."
+  where: ["a-hylomorphic-theory-of-everything"]
+
+- id: form-hylomorphic
+  en: "Form"
+  ru: "форма"
+  kind: translated
+  status: established
+  tip: "«То, что значит быть вещью»."
+  definition: "«То, что значит быть вещью». Форма потенциально отделима от материи, но не может быть без неё; форма есть система частей, удерживающая себя во времени."
+  where: ["a-hylomorphic-theory-of-everything"]
+
+- id: matter-hylomorphic
+  en: "Matter"
+  ru: "материя"
+  kind: translated
+  status: translator
+  tip: "То, что составляет элементарные части вещи."
+  definition: "То, что составляет элементарные части вещи. У автора материя не тождественна физическому: материально всё, что функционирует как составляющая формы."
+  where: ["a-hylomorphic-theory-of-everything"]
+
+- id: substance-hylomorphic
+  en: "Substance"
+  ru: "субстанция"
+  kind: translated
+  status: established
+  tip: "Существующая вещь как соединение формы и материи."
+  definition: "Существующая вещь как соединение формы и материи."
+  where: ["a-hylomorphic-theory-of-everything"]
+
+- id: strata
+  en: "Strata"
+  ru: "страты"
+  kind: translated
+  status: translator
+  tip: "Классы субстанций с общей формой взаимодействия: физические, химические, биологические, экологические, социологические, психологические."
+  definition: "Классы субстанций с общей формой взаимодействия: физические, химические, биологические, экологические, социологические, психологические. Высшая страта возникает как равновесие низшей."
+  where: ["a-hylomorphic-theory-of-everything"]
+
+- id: formal-descendance
+  en: "formal descendance"
+  ru: "формальное нисхождение"
+  kind: translated
+  status: translator
+  tip: "Авторская модель эмерджентности: форма возникает не потому, что части причинно «собирают» её снизу, а потому, что материя «спускается» к ней как к равновесию."
+  definition: "Авторская модель эмерджентности: форма возникает не потому, что части причинно «собирают» её снизу, а потому, что материя «спускается» к ней как к равновесию. Противоположность причинному восхождению."
+  where: ["a-hylomorphic-theory-of-everything"]
+
+- id: coteleology
+  en: "coteleology"
+  ru: "котелеология"
+  kind: translated
+  status: review
+  tip: "Авторский неологизм (co- + teleology): учение об общей цели (telos) частей и целого."
+  definition: "Авторский неологизм (co- + teleology): учение об общей цели (telos) частей и целого. Часть интегрирована в целое в той мере, в какой служит его телосу."
+  where: ["religion-coteleology-and-the-gnonnic-eschaton-part-1"]
+
+- id: gnonnic
+  en: "Gnonnic"
+  ru: "гнонический"
+  kind: translated
+  status: translator
+  tip: "Относящийся к Gnon — «закону природы», «воле природы», которая требует расти или погибнуть."
+  definition: "Относящийся к Gnon — «закону природы», «воле природы», которая требует расти или погибнуть."
+  where: ["gnonologia"]
+
+- id: gnonnic-eschaton
+  en: "Gnonnic eschaton"
+  ru: "гнонический эсхатон"
+  kind: translated
+  status: translator
+  tip: "Конечное состояние, к которому ведёт Gnon; предел, в котором общество либо утверждается в бытии, либо распадается."
+  definition: "Конечное состояние, к которому ведёт Gnon; предел, в котором общество либо утверждается в бытии, либо распадается."
+  where: ["religion-coteleology-and-the-gnonnic-eschaton-part-1"]
+
+- id: behavioral-verificationism
+  en: "behavioral verificationism"
+  ru: "поведенческий верификационизм"
+  kind: translated
+  status: translator
+  tip: "Авторская методология: проверять убеждения и намерения по поведению, а не по декларациям; слова, не проявляющиеся в поведении, не считаются знанием."
+  definition: "Авторская методология: проверять убеждения и намерения по поведению, а не по декларациям; слова, не проявляющиеся в поведении, не считаются знанием."
+  where: ["an-introduction-to-behavioral-verificationism-part-1"]
+
+- id: component-psychology
+  en: "component psychology"
+  ru: "компонентная психология"
+  kind: translated
+  status: translator
+  tip: "Авторский подход: разложение психики на компоненты и способности и объяснение поведения через их взаимодействие, а не через единое «я»."
+  definition: "Авторский подход: разложение психики на компоненты и способности и объяснение поведения через их взаимодействие, а не через единое «я»."
+  where: ["an-introduction-to-component-psychology-part-1"]
+
+- id: cathedralism
+  en: "Cathedralism"
+  ru: "соборизм"
+  kind: translated
+  status: translator
+  tip: "Теория Собора как правящего комплекса университетов, прессы, бюрократии и НКО, задающего границы допустимого мнения."
+  definition: "Теория Собора как правящего комплекса университетов, прессы, бюрократии и НКО, задающего границы допустимого мнения."
+  where: ["a-comprehensive-introduction-to-cathedralism-part-1"]
+
+- id: demotist-singularity
+  en: "demotist singularity"
+  ru: "демотистская сингулярность"
+  kind: translated
+  status: translator
+  tip: "Точка, в которой демотизм (власть большинства/толпы) разрушает социальные иерархии и сети до состояния, где явления перестают объясняться; противоположность правой сингулярности."
+  definition: "Точка, в которой демотизм (власть большинства/толпы) разрушает социальные иерархии и сети до состояния, где явления перестают объясняться; противоположность правой сингулярности."
+  where: ["the-theory-of-demotist-singularity"]
+
+- id: rightist-singularity
+  en: "Rightist singularity"
+  ru: "правая сингулярность"
+  kind: translated
+  status: translator
+  tip: "Вектор K-отбора, стабильности, капитала и низкого временного предпочтения, ведущий к «точке Омега» — недостижимому пределу максимальной устойчивости."
+  definition: "Вектор K-отбора, стабильности, капитала и низкого временного предпочтения, ведущий к «точке Омега» — недостижимому пределу максимальной устойчивости."
+  where: ["the-rightist-singularity"]
+
+- id: intraelite-competition
+  en: "intraelite competition"
+  ru: "внутриэлитная конкуренция"
+  kind: translated
+  status: adjacent
+  tip: "Конкуренция внутри элит за статус и власть, объясняющая смену идеологий и политических формул."
+  definition: "Конкуренция внутри элит за статус и власть, объясняющая смену идеологий и политических формул."
+  where: ["weaponizing-orthodoxy"]
+
+- id: apex-meme
+  en: "apex meme"
+  ru: "апекс-мем"
+  kind: translated
+  status: review
+  tip: "Мем верхнего уровня, задающий рамку для остальных мемов идеологии; его смена меняет всю систему."
+  definition: "Мем верхнего уровня, задающий рамку для остальных мемов идеологии; его смена меняет всю систему."
+  where: ["dialectical-ideologism-and-apex-memes"]
+
+- id: memetic-epidemiology
+  en: "memetic epidemiology"
+  ru: "меметическая эпидемиология"
+  kind: translated
+  status: translator
+  tip: "Изучение распространения мемов и мемплексов по модели эпидемий: заражение, носители, иммунитет, горизонтальная и вертикальная передача."
+  definition: "Изучение распространения мемов и мемплексов по модели эпидемий: заражение, носители, иммунитет, горизонтальная и вертикальная передача."
+  where: ["memetic-epidemiology-and-ultrateilhardianism"]
+
+- id: memetic-decay
+  en: "memetic decay"
+  ru: "меметическое разложение"
+  kind: translated
+  status: translator
+  tip: "Потеря смысла, силы или точности мема при передаче; накопление искажений, ведущее к вырождению идеологии."
+  definition: "Потеря смысла, силы или точности мема при передаче; накопление искажений, ведущее к вырождению идеологии."
+  where: ["memetic-decay"]
+
+- id: memetic-technology
+  en: "memetic technology"
+  ru: "меметическая технология"
+  kind: translated
+  status: translator
+  tip: "Средства производства и распространения мемов: письменность, печать, медиа, сети."
+  definition: "Средства производства и распространения мемов: письменность, печать, медиа, сети. Меняют скорость и направление передачи."
+  where: ["memetic-technology-and-the-printing-press"]
+
+- id: cargo-cult
+  en: "cargo cult"
+  ru: "карго-культ"
+  kind: translated
+  status: adjacent
+  tip: "Имитация практики без понимания её причин и без работающего механизма; внешняя форма без содержания."
+  definition: "Имитация практики без понимания её причин и без работающего механизма; внешняя форма без содержания."
+  where: ["cargo-cult-education"]
+
+- id: cargo-cult-education
+  en: "cargo cult education"
+  ru: "карго-культ в образовании"
+  kind: translated
+  status: translator
+  tip: "Имитация обучения: процедуры, ритуалы и отчёты есть, а передача знания и навыка — нет."
+  definition: "Имитация обучения: процедуры, ритуалы и отчёты есть, а передача знания и навыка — нет."
+  where: ["cargo-cult-education"]
+
+- id: struggle-ontology
+  en: "struggle ontology"
+  ru: "онтология борьбы"
+  kind: translated
+  status: review
+  tip: "Онтологическая установка, в которой борьба — базовое отношение между формами; у автора связана с Gnon и полом."
+  definition: "Онтологическая установка, в которой борьба — базовое отношение между формами; у автора связана с Gnon и полом."
+  where: ["struggle-ontology"]
+
+- id: population-cycle
+  en: "population cycle"
+  ru: "популяционный цикл"
+  kind: translated
+  status: adjacent
+  tip: "Циклическая динамика численности и качества населения: рост, перенаселение, отбор, спад."
+  definition: "Циклическая динамика численности и качества населения: рост, перенаселение, отбор, спад."
+  where: ["the-population-cycle-and-human-history"]
+
+- id: well-established-order
+  en: "well-established order assumption"
+  ru: "допущение устоявшегося порядка"
+  kind: translated
+  status: translator
+  tip: "Аналитическая предпосылка о том, что порядок уже установлен; задача теории — объяснить его устойчивость, а не вывести из договора."
+  definition: "Аналитическая предпосылка о том, что порядок уже установлен; задача теории — объяснить его устойчивость, а не вывести из договора."
+  where: ["the-well-established-order-assumption"]
+
+- id: descriptive-anarchy
+  en: "descriptive anarchy"
+  ru: "описательная анархия"
+  kind: translated
+  status: translator
+  tip: "Анархия как описание фактического порядка без государства, а не как нормативный идеал."
+  definition: "Анархия как описание фактического порядка без государства, а не как нормативный идеал."
+  where: ["descriptive-and-prescriptive-forms-of-anarchy"]
+
+- id: prescriptive-anarchy
+  en: "prescriptive anarchy"
+  ru: "предписывающая анархия"
+  kind: translated
+  status: translator
+  tip: "Анархия как нормативный проект: каким общество должно быть."
+  definition: "Анархия как нормативный проект: каким общество должно быть."
+  where: ["descriptive-and-prescriptive-forms-of-anarchy"]
+
+- id: socioeconomic-arrangement
+  en: "socioeconomic arrangement"
+  ru: "социально-экономическое устройство"
+  kind: translated
+  status: translator
+  tip: "Устойчивая конфигурация собственности, власти, обмена и статуса в обществе."
+  definition: "Устойчивая конфигурация собственности, власти, обмена и статуса в обществе."
+  where: ["socioeconomic-and-political-arrangement"]
+
+- id: legal-order
+  en: "legal order"
+  ru: "правовой порядок"
+  kind: translated
+  status: adjacent
+  tip: "Система правил, институтов и санкций, обеспечивающая предсказуемость взаимодействий."
+  definition: "Система правил, институтов и санкций, обеспечивающая предсказуемость взаимодействий."
+  where: ["the-well-established-order-assumption"]
+
+- id: speculative-anarchism
+  en: "speculative anarchism"
+  ru: "спекулятивный анархизм"
+  kind: translated
+  status: translator
+  tip: "Авторский проект анархии, основанный на спекулятивном анализе возможных порядков, а не на готовой программе."
+  definition: "Авторский проект анархии, основанный на спекулятивном анализе возможных порядков, а не на готовой программе."
+  where: ["speculative-anarchism"]
+
+- id: anarcho-institutionalism
+  en: "anarcho-institutionalism"
+  ru: "анархо-институционализм"
+  kind: translated
+  status: translator
+  tip: "Анархия без государства, но с сильными добровольными институтами: семьёй, церковью, братствами, бизнесом, местными сообществами."
+  definition: "Анархия без государства, но с сильными добровольными институтами: семьёй, церковью, братствами, бизнесом, местными сообществами."
+  where: ["apologia-pro-animperium-sua"]
+
+- id: entryism
+  en: "entryism"
+  ru: "энтризм"
+  kind: translated
+  status: established
+  tip: "Проникновение внешних ценностей или людей в группу и подчинение её внешней системе стимулов; часто происходит непреднамеренно."
+  definition: "Проникновение внешних ценностей или людей в группу и подчинение её внешней системе стимулов; часто происходит непреднамеренно."
+  where: ["the-mechanics-of-entryism"]
+
+- id: overton-window
+  en: "Overton window"
+  ru: "окно Овертона"
+  kind: translated
+  status: adjacent
+  tip: "Диапазон мнений, которые считаются политически приемлемыми в данном обществе."
+  definition: "Диапазон мнений, которые считаются политически приемлемыми в данном обществе."
+  where: ["smash-the-overton-window"]
+
+- id: linguistic-functional-fixedness
+  en: "linguistic functional-fixedness"
+  ru: "лингвистическая функциональная фиксированность"
+  kind: translated
+  status: translator
+  tip: "Перенос «функциональной фиксированности» на слова: слово закрепляется за одной функцией и перестаёт замечаться в других."
+  definition: "Перенос «функциональной фиксированности» на слова: слово закрепляется за одной функцией и перестаёт замечаться в других."
+  where: ["linguistic-functional-fixedness"]
+
+- id: denarrativism
+  en: "denarrativism"
+  ru: "денарративизм"
+  kind: translated
+  status: translator
+  tip: "Распознавание нарратива как эвристического образа, наложенного на данные, а не как самой реальности."
+  definition: "Распознавание нарратива как эвристического образа, наложенного на данные, а не как самой реальности."
+  where: ["denarrativism"]
+
+- id: angelic-language
+  en: "angelic language"
+  ru: "ангельский язык"
+  kind: translated
+  status: review
+  tip: "У автора — язык чистых форм, ангелов и интеллигенций; предел языка, не отягощённого материей."
+  definition: "У автора — язык чистых форм, ангелов и интеллигенций; предел языка, не отягощённого материей."
+  where: ["angelic-language"]
+
+- id: sorcery
+  en: "sorcery"
+  ru: "колдовство"
+  kind: translated
+  status: translator
+  tip: "У автора — влияние на реальность через знаки, ритуалы, жесты и язык."
+  definition: "У автора — влияние на реальность через знаки, ритуалы, жесты и язык. Риторика и пропаганда — ветви колдовства; «магия» здесь социальная, а не сверхъестественная."
+  where: ["the-principles-of-sorcery"]
+
+- id: troll-ontology
+  en: "ontology of the troll"
+  ru: "онтология тролля"
+  kind: translated
+  status: translator
+  tip: "Анализ троллинга как намеренной провокации иррациональной реакции, выявляющей скрытое невежество."
+  definition: "Анализ троллинга как намеренной провокации иррациональной реакции, выявляющей скрытое невежество."
+  where: ["an-ontology-of-the-troll"]
+
+- id: black-magic
+  en: "black magic"
+  ru: "чёрная магия"
+  kind: translated
+  status: review
+  tip: "У автора — риторическая манипуляция и злоупотребление знаками; используется как анализ языковых стратегий."
+  definition: "У автора — риторическая манипуляция и злоупотребление знаками; используется как анализ языковых стратегий."
+  where: ["serious-and-not-so-serious-rape-a-case-study-in-black-magic"]
+
+- id: deep-state
+  en: "deep state"
+  ru: "глубинное государство"
+  kind: translated
+  status: adjacent
+  tip: "Неформальная сеть институтов, ведомств и элит, влияющая на политику независимо от выборных органов."
+  definition: "Неформальная сеть институтов, ведомств и элит, влияющая на политику независимо от выборных органов."
+  where: ["ingredients-of-the-deep-state"]
+
+- id: machine-lords
+  en: "Machine Lords"
+  ru: "машинные господа"
+  kind: translated
+  status: translator
+  tip: "Образ господства машин или ИИ над обществом; у автора связан с капитализацией и эволюцией."
+  definition: "Образ господства машин или ИИ над обществом; у автора связан с капитализацией и эволюцией."
+  where: ["the-machine-lords"]
+
+- id: humanity-capitalization
+  en: "humanity, capitalization"
+  ru: "капитализация человечества"
+  kind: translated
+  status: translator
+  tip: "Превращение человека и человечества в капитал, актив и объект инвестирования."
+  definition: "Превращение человека и человечества в капитал, актив и объект инвестирования."
+  where: ["humanity-capitalization-and-ai-part-1"]
+
+- id: techno-capitalist-eschatology
+  en: "techno-capitalist eschatology"
+  ru: "техно-капиталистическая эсхатология"
+  kind: translated
+  status: translator
+  tip: "Учение о конце истории, заданном технико-капиталистическим развитием; темпоральная структура техно-капитализма."
+  definition: "Учение о конце истории, заданном технико-капиталистическим развитием; темпоральная структура техно-капитализма."
+  where: ["techno-capitalist-eschatology-and-the-traditional-self"]
+
+- id: traditional-self
+  en: "traditional self"
+  ru: "традиционное «я»"
+  kind: translated
+  status: translator
+  tip: "Самость, укоренённая в традиции, семье и общине, противопоставленная атомизированному модерному субъекту."
+  definition: "Самость, укоренённая в традиции, семье и общине, противопоставленная атомизированному модерному субъекту."
+  where: ["techno-capitalist-eschatology-and-the-traditional-self"]
+
+- id: eudaimonia
+  en: "eudaimonia"
+  ru: "эвдемония"
+  kind: translated
+  status: adjacent
+  tip: "Процветание, блаженство, осуществление человеческой цели; аристотелевское понятие, используемое в этике общего блага."
+  definition: "Процветание, блаженство, осуществление человеческой цели; аристотелевское понятие, используемое в этике общего блага."
+  where: ["eudaimonia-and-the-end-of-society"]
+
+- id: common-good
+  en: "common good"
+  ru: "общее благо"
+  kind: translated
+  status: adjacent
+  tip: "Благо, достижимое только совместно и не сводимое к сумме индивидуальных благ."
+  definition: "Благо, достижимое только совместно и не сводимое к сумме индивидуальных благ."
+  where: ["eudaimonia-and-the-end-of-society"]
+
+- id: subsidiarity
+  en: "subsidiarity"
+  ru: "субсидиарность"
+  kind: translated
+  status: adjacent
+  tip: "Принцип, по которому решения принимаются на возможно более низком уровне; вышестоящий уровень вмешивается лишь при необходимости."
+  definition: "Принцип, по которому решения принимаются на возможно более низком уровне; вышестоящий уровень вмешивается лишь при необходимости."
+  where: ["the-spirit-of-the-law"]
+
+- id: distributism
+  en: "distributism"
+  ru: "дистрибутизм"
+  kind: translated
+  status: adjacent
+  tip: "Католическая социально-экономическая доктрина: широкое распределение собственности, ремесло, семья, малые предприятия; альтернатива и капитализму, и социализму."
+  definition: "Католическая социально-экономическая доктрина: широкое распределение собственности, ремесло, семья, малые предприятия; альтернатива и капитализму, и социализму."
+  where: ["distributism-and-anarcho-capitalism"]
+
+- id: corporatism
+  en: "corporatism"
+  ru: "корпоративизм"
+  kind: translated
+  status: adjacent
+  tip: "Сословно-корпоративная организация общества через профессиональные и религиозные корпорации; не «корпорократия» и не власть корпораций."
+  definition: "Сословно-корпоративная организация общества через профессиональные и религиозные корпорации; не «корпорократия» и не власть корпораций."
+  where: ["distributism-and-anarcho-capitalism"]
+
+- id: solidarism
+  en: "solidarism"
+  ru: "солидаризм"
+  kind: translated
+  status: adjacent
+  tip: "Социальная доктрина, подчёркивающая взаимные обязательства и солидарность групп, а не только индивидуальный договор."
+  definition: "Социальная доктрина, подчёркивающая взаимные обязательства и солидарность групп, а не только индивидуальный договор."
+  where: ["distributism-and-anarcho-capitalism"]
+
+- id: usury
+  en: "usury"
+  ru: "ростовщичество"
+  kind: translated
+  status: adjacent
+  tip: "Взимание процента за ссуду; в католической традиции — предмет морального осуждения, у автора — аргумент против финансового капитализма."
+  definition: "Взимание процента за ссуду; в католической традиции — предмет морального осуждения, у автора — аргумент против финансового капитализма."
+  where: ["distributism-and-anarcho-capitalism"]
+
+- id: fiat-money
+  en: "fiat money"
+  ru: "фиатные деньги"
+  kind: translated
+  status: adjacent
+  tip: "Деньги, ценность которых держится на государственном принуждении и доверии, а не на металле или товаре."
+  definition: "Деньги, ценность которых держится на государственном принуждении и доверии, а не на металле или товаре."
+  where: ["the-problem-with-fiat-money-according-to-economics-101"]
+
+- id: praxeology
+  en: "praxeology"
+  ru: "праксеология"
+  kind: translated
+  status: adjacent
+  tip: "Наука о человеческой деятельности как таковой; австрийская методологическая традиция."
+  definition: "Наука о человеческой деятельности как таковой; австрийская методологическая традиция."
+  where: ["the-economists-hustle"]
+
+- id: marginal-utility
+  en: "marginal utility"
+  ru: "предельная полезность"
+  kind: translated
+  status: adjacent
+  tip: "Добавочная полезность от единицы блага; основа субъективной теории ценности."
+  definition: "Добавочная полезность от единицы блага; основа субъективной теории ценности."
+  where: ["the-economists-hustle"]
+
+- id: opportunity-cost
+  en: "opportunity cost"
+  ru: "альтернативная стоимость"
+  kind: translated
+  status: adjacent
+  tip: "Ценность лучшей упущенной альтернативы при выборе."
+  definition: "Ценность лучшей упущенной альтернативы при выборе."
+  where: ["the-conceptual-tools-of-neoreactionary-study"]
+
+- id: public-goods
+  en: "public goods"
+  ru: "общественные блага"
+  kind: translated
+  status: adjacent
+  tip: "Блага, которые нелегко исключить из потребления и которые потребляются совместно; классический аргумент о «провале рынка»."
+  definition: "Блага, которые нелегко исключить из потребления и которые потребляются совместно; классический аргумент о «провале рынка»."
+  where: ["market-failure-as-species-of-institutional-dissolution"]
+
+- id: externalities
+  en: "externalities"
+  ru: "внешние эффекты"
+  kind: translated
+  status: adjacent
+  tip: "Издержки или выгоды, не учтённые в добровольной сделке и падающие на третьих лиц."
+  definition: "Издержки или выгоды, не учтённые в добровольной сделке и падающие на третьих лиц."
+  where: ["market-failure-as-species-of-institutional-dissolution"]
+
+- id: regulatory-capture
+  en: "regulatory capture"
+  ru: "регуляторный захват"
+  kind: translated
+  status: adjacent
+  tip: "Ситуация, когда регулятор начинает обслуживать интересы регулируемой отрасли."
+  definition: "Ситуация, когда регулятор начинает обслуживать интересы регулируемой отрасли."
+  where: ["market-failure-as-species-of-institutional-dissolution"]
+
+- id: rent-seeking
+  en: "rent-seeking"
+  ru: "поиск ренты"
+  kind: translated
+  status: adjacent
+  tip: "Усилия по получению дохода через политические привилегии, а не через производство."
+  definition: "Усилия по получению дохода через политические привилегии, а не через производство."
+  where: ["market-failure-as-species-of-institutional-dissolution"]
+
+- id: nash-equilibrium
+  en: "Nash equilibrium"
+  ru: "равновесие Нэша"
+  kind: translated
+  status: adjacent
+  tip: "Профиль стратегий, в котором ни один игрок не выигрывает, меняя стратегию в одиночку."
+  definition: "Профиль стратегий, в котором ни один игрок не выигрывает, меняя стратегию в одиночку."
+  where: ["oppression-as-game-theoretic-solution-to-collective-action-problems"]
+
+- id: pareto-efficiency
+  en: "Pareto efficiency"
+  ru: "эффективность по Парето"
+  kind: translated
+  status: adjacent
+  tip: "Состояние, в котором нельзя улучшить положение одного, не ухудшив положение другого."
+  definition: "Состояние, в котором нельзя улучшить положение одного, не ухудшив положение другого."
+  where: ["solve-for-the-maximin"]
+
+- id: prisoner-dilemma
+  en: "prisoner's dilemma"
+  ru: "дилемма заключённого"
+  kind: translated
+  status: adjacent
+  tip: "Игра, в которой индивидуально рациональные стратегии дают коллективно худший результат."
+  definition: "Игра, в которой индивидуально рациональные стратегии дают коллективно худший результат."
+  where: ["growing-to-fail"]
+
+- id: coordination-problem
+  en: "coordination problem"
+  ru: "проблема координации"
+  kind: translated
+  status: adjacent
+  tip: "Задача согласования действий без общего центра; решается сигналами, нормами, фокальными точками."
+  definition: "Задача согласования действий без общего центра; решается сигналами, нормами, фокальными точками."
+  where: ["the-china-brain-society"]
+
+- id: collective-action
+  en: "collective action problem"
+  ru: "проблема коллективного действия"
+  kind: translated
+  status: adjacent
+  tip: "Трудность совместного действия, когда выгода общая, а издержки индивидуальны."
+  definition: "Трудность совместного действия, когда выгода общая, а издержки индивидуальны."
+  where: ["oppression-as-game-theoretic-solution-to-collective-action-problems"]
+
+- id: tragedy-commons
+  en: "tragedy of the commons"
+  ru: "трагедия общин"
+  kind: translated
+  status: adjacent
+  tip: "Истощение общего ресурса из-за индивидуального стремления максимизировать выгоду."
+  definition: "Истощение общего ресурса из-за индивидуального стремления максимизировать выгоду."
+  where: ["ecology-exploitation-and-equilibrium"]
+
+- id: evolutionary-stable-strategy
+  en: "evolutionarily stable strategy"
+  ru: "эволюционно стабильная стратегия"
+  kind: translated
+  status: adjacent
+  tip: "Стратегия, которую не может вытеснить мутантная стратегия в популяции."
+  definition: "Стратегия, которую не может вытеснить мутантная стратегия в популяции."
+  where: ["when-doves-become-hawks"]
+
+- id: carcinisation
+  en: "carcinisation"
+  ru: "карцинизация"
+  kind: translated
+  status: adjacent
+  tip: "Эволюционное многократное возникновение крабообразной формы; у автора — модель сходимости форм."
+  definition: "Эволюционное многократное возникновение крабообразной формы; у автора — модель сходимости форм."
+  where: ["game-theory-carcinisation-and-the-omega-point-2"]
+
+- id: omega-point
+  en: "Omega Point"
+  ru: "точка Омега"
+  kind: translated
+  status: adjacent
+  tip: "Предельная точка сходимости эволюции/истории; у Тейяра — конечное единство, у автора — недостижимый предел устойчивости."
+  definition: "Предельная точка сходимости эволюции/истории; у Тейяра — конечное единство, у автора — недостижимый предел устойчивости."
+  where: ["game-theory-carcinisation-and-the-omega-point-2"]
+
+- id: teilhardianism
+  en: "Teilhardianism"
+  ru: "тейярдизм"
+  kind: translated
+  status: adjacent
+  tip: "Эволюционная теология Пьера Тейяра де Шардена: движение материи к сознанию и точке Омега."
+  definition: "Эволюционная теология Пьера Тейяра де Шардена: движение материи к сознанию и точке Омега."
+  where: ["memetic-epidemiology-and-ultrateilhardianism"]
+
+- id: ultrateilhardianism
+  en: "Ultrateilhardianism"
+  ru: "ультратейярдизм"
+  kind: translated
+  status: translator
+  tip: "Авторский термин для радикализированной версии тейярдизма, применяемой к мемам и истории."
+  definition: "Авторский термин для радикализированной версии тейярдизма, применяемой к мемам и истории."
+  where: ["memetic-epidemiology-and-ultrateilhardianism"]
+
+- id: logos
+  en: "Logos"
+  ru: "Логос"
+  kind: translated
+  status: established
+  tip: "Слово, разум, порядок; в Евангелии от Иоанна — второе Лицо Троицы."
+  definition: "Слово, разум, порядок; в Евангелии от Иоанна — второе Лицо Троицы. У автора — «другое имя Разума»."
+  where: ["religion-coteleology-and-the-gnonnic-eschaton-part-1"]
+
+- id: telos
+  en: "telos"
+  ru: "телос"
+  kind: translated
+  status: established
+  tip: "Цель, завершение, внутренняя направленность вещи или процесса."
+  definition: "Цель, завершение, внутренняя направленность вещи или процесса."
+  where: ["a-hylomorphic-theory-of-everything"]
+
+- id: eschaton
+  en: "eschaton"
+  ru: "эсхатон"
+  kind: translated
+  status: established
+  tip: "Последнее состояние мира, конец истории."
+  definition: "Последнее состояние мира, конец истории."
+  where: ["religion-coteleology-and-the-gnonnic-eschaton-part-1"]
+
+- id: providence
+  en: "providence"
+  ru: "провидение"
+  kind: translated
+  status: established
+  tip: "Попечение Бога о мире и истории; у автора Gnon — «воплощённая воля» провидения."
+  definition: "Попечение Бога о мире и истории; у автора Gnon — «воплощённая воля» провидения."
+  where: ["gnonologia"]
+
+- id: natural-law
+  en: "natural law"
+  ru: "естественный закон"
+  kind: translated
+  status: established
+  tip: "Универсальный моральный порядок, познаваемый разумом независимо от позитивного законодательства."
+  definition: "Универсальный моральный порядок, познаваемый разумом независимо от позитивного законодательства."
+  where: ["the-anarcho-papist-manifesto"]
+
+- id: magisterium
+  en: "Magisterium"
+  ru: "магистериум"
+  kind: translated
+  status: adjacent
+  tip: "Учительный авторитет Церкви, толкующий Писание и Предание."
+  definition: "Учительный авторитет Церкви, толкующий Писание и Предание."
+  where: ["the-anarcho-papist-manifesto"]
+
+- id: papal-infallibility
+  en: "papal infallibility"
+  ru: "папская непогрешимость"
+  kind: translated
+  status: adjacent
+  tip: "Католический догмат: папа не может ошибаться, когда учит ex cathedra по вопросам веры и нравов."
+  definition: "Католический догмат: папа не может ошибаться, когда учит ex cathedra по вопросам веры и нравов."
+  where: ["the-anarcho-papist-manifesto"]
+
+- id: imago-dei
+  en: "imago Dei"
+  ru: "образ Божий"
+  kind: translated
+  status: established
+  tip: "Богословское учение о человеке как образе Бога; у автора — основа достоинства личности."
+  definition: "Богословское учение о человеке как образе Бога; у автора — основа достоинства личности."
+  where: ["the-anarcho-papist-manifesto"]
+
+- id: original-sin
+  en: "original sin"
+  ru: "первородный грех"
+  kind: translated
+  status: established
+  tip: "Повреждение человеческой природы после грехопадения; у автора — антропологическая предпосылка консерватизма."
+  definition: "Повреждение человеческой природы после грехопадения; у автора — антропологическая предпосылка консерватизма."
+  where: ["the-anarcho-papist-manifesto"]
+
+- id: grace
+  en: "grace"
+  ru: "благодать"
+  kind: translated
+  status: established
+  tip: "Незаслуженный дар Бога, исцеляющий и возвышающий природу."
+  definition: "Незаслуженный дар Бога, исцеляющий и возвышающий природу."
+  where: ["the-anarcho-papist-manifesto"]
+
+- id: sacrament
+  en: "sacrament"
+  ru: "таинство"
+  kind: translated
+  status: established
+  tip: "Видимый знак невидимой благодати; в католицизме — семь таинств."
+  definition: "Видимый знак невидимой благодати; в католицизме — семь таинств."
+  where: ["the-anarcho-papist-manifesto"]
+
+- id: transubstantiation
+  en: "transubstantiation"
+  ru: "пресуществление"
+  kind: translated
+  status: established
+  tip: "Католическое учение о превращении хлеба и вина в Тело и Кровь Христа при сохранении видимых свойств."
+  definition: "Католическое учение о превращении хлеба и вина в Тело и Кровь Христа при сохранении видимых свойств."
+  where: ["the-anarcho-papist-manifesto"]
+
+- id: thomism
+  en: "Thomism"
+  ru: "томизм"
+  kind: translated
+  status: established
+  tip: "Философско-богословская система Фомы Аквинского, соединяющая Аристотеля и христианство."
+  definition: "Философско-богословская система Фомы Аквинского, соединяющая Аристотеля и христианство."
+  where: ["a-hylomorphic-theory-of-everything"]
+
+- id: scholasticism
+  en: "Scholasticism"
+  ru: "схоластика"
+  kind: translated
+  status: established
+  tip: "Средневековая университетская традиция строгого рассуждения и комментария, особенно в XIII–XV веках."
+  definition: "Средневековая университетская традиция строгого рассуждения и комментария, особенно в XIII–XV веках."
+  where: ["a-hylomorphic-theory-of-everything"]
+
+- id: fideism
+  en: "fideism"
+  ru: "фидеизм"
+  kind: translated
+  status: adjacent
+  tip: "Установка, при которой вера не нуждается в разумном обосновании и даже противопоставлена ему."
+  definition: "Установка, при которой вера не нуждается в разумном обосновании и даже противопоставлена ему."
+  where: ["the-anarcho-papist-manifesto"]
+
+- id: nominalism
+  en: "nominalism"
+  ru: "номинализм"
+  kind: translated
+  status: adjacent
+  tip: "Учение, по которому общие понятия — только имена, а реальны лишь единичные вещи."
+  definition: "Учение, по которому общие понятия — только имена, а реальны лишь единичные вещи."
+  where: ["logic-and-ontological-foundations"]
+
+- id: universals
+  en: "universals"
+  ru: "универсалии"
+  kind: translated
+  status: adjacent
+  tip: "Общие понятия (роды, виды, свойства); спор об их онтологическом статусе — реализм versus номинализм."
+  definition: "Общие понятия (роды, виды, свойства); спор об их онтологическом статусе — реализм versus номинализм."
+  where: ["logic-and-ontological-foundations"]
+
+- id: foundationalism
+  en: "foundationalism"
+  ru: "фундационализм"
+  kind: translated
+  status: adjacent
+  tip: "Эпистемологическая позиция: знание опирается на базовые, далее не обосновываемые утверждения."
+  definition: "Эпистемологическая позиция: знание опирается на базовые, далее не обосновываемые утверждения."
+  where: ["the-problem-of-knowledge-and-error"]
+
+- id: coherentism
+  en: "coherentism"
+  ru: "когерентизм"
+  kind: translated
+  status: adjacent
+  tip: "Эпистемологическая позиция: обоснование есть связность системы убеждений, а не опора на фундамент."
+  definition: "Эпистемологическая позиция: обоснование есть связность системы убеждений, а не опора на фундамент."
+  where: ["the-problem-of-knowledge-and-error"]
+
+- id: a-priori
+  en: "a priori"
+  ru: "априори"
+  kind: translated
+  status: established
+  tip: "Знание, независимое от опыта, до опыта."
+  definition: "Знание, независимое от опыта, до опыта."
+  where: ["an-a-priori-argument-concerning-human-biodiversity"]
+
+- id: a-posteriori
+  en: "a posteriori"
+  ru: "апостериори"
+  kind: translated
+  status: established
+  tip: "Знание, полученное из опыта, после опыта."
+  definition: "Знание, полученное из опыта, после опыта."
+  where: ["the-problem-of-knowledge-and-error"]
+
+- id: analytic-synthetic
+  en: "analytic/synthetic"
+  ru: "аналитическое/синтетическое"
+  kind: translated
+  status: established
+  tip: "Различение суждений, истинных по смыслу, и суждений, расширяющих знание о мире."
+  definition: "Различение суждений, истинных по смыслу, и суждений, расширяющих знание о мире."
+  where: ["the-positive-problem-of-logical-positivism"]
+
+- id: logical-positivism
+  en: "logical positivism"
+  ru: "логический позитивизм"
+  kind: translated
+  status: established
+  tip: "Философское течение XX века: осмысленны только утверждения, проверяемые опытом или истинные по определению."
+  definition: "Философское течение XX века: осмысленны только утверждения, проверяемые опытом или истинные по определению."
+  where: ["the-positive-problem-of-logical-positivism"]
+
+- id: verificationism
+  en: "verificationism"
+  ru: "верификационизм"
+  kind: translated
+  status: established
+  tip: "Критерий осмысленности через возможность опытной проверки; у автора переосмыслен как поведенческий."
+  definition: "Критерий осмысленности через возможность опытной проверки; у автора переосмыслен как поведенческий."
+  where: ["an-introduction-to-behavioral-verificationism-part-1"]
+
+- id: falsificationism
+  en: "falsificationism"
+  ru: "фальсификационизм"
+  kind: translated
+  status: adjacent
+  tip: "Критерий научности Поппера: теория научна, если её можно опровергнуть опытом."
+  definition: "Критерий научности Поппера: теория научна, если её можно опровергнуть опытом."
+  where: ["the-positive-problem-of-logical-positivism"]
+
+- id: paradigm
+  en: "paradigm"
+  ru: "парадигма"
+  kind: translated
+  status: established
+  tip: "Образец постановки и решения задач, задающий рамку научной дисциплины (куновское понятие)."
+  definition: "Образец постановки и решения задач, задающий рамку научной дисциплины (куновское понятие)."
+  where: ["the-conceptual-tools-of-neoreactionary-study"]
+
+- id: theory-ladenness
+  en: "theory-ladenness"
+  ru: "теоретическая нагруженность"
+  kind: translated
+  status: adjacent
+  tip: "Наблюдение всегда опосредовано теорией и предпосылками наблюдателя."
+  definition: "Наблюдение всегда опосредовано теорией и предпосылками наблюдателя."
+  where: ["linguistic-functional-fixedness"]
+
+- id: incommensurability
+  en: "incommensurability"
+  ru: "несоизмеримость"
+  kind: translated
+  status: adjacent
+  tip: "Невозможность прямого перевода и сравнения конкурирующих теорий/парадигм."
+  definition: "Невозможность прямого перевода и сравнения конкурирующих теорий/парадигм."
+  where: ["the-conceptual-tools-of-neoreactionary-study"]
+
+- id: scientism
+  en: "scientism"
+  ru: "сциентизм"
+  kind: translated
+  status: adjacent
+  tip: "Убеждение, что научный метод — единственный или высший способ познания."
+  definition: "Убеждение, что научный метод — единственный или высший способ познания."
+  where: ["the-positive-problem-of-logical-positivism"]
+
+- id: induction
+  en: "induction"
+  ru: "индукция"
+  kind: translated
+  status: established
+  tip: "Вывод от частных наблюдений к общему правилу."
+  definition: "Вывод от частных наблюдений к общему правилу."
+  where: ["the-problem-of-knowledge-and-error"]
+
+- id: deduction
+  en: "deduction"
+  ru: "дедукция"
+  kind: translated
+  status: established
+  tip: "Вывод от общих посылок к необходимым следствиям."
+  definition: "Вывод от общих посылок к необходимым следствиям."
+  where: ["logic-and-ontological-foundations"]
+
+- id: abduction
+  en: "abduction"
+  ru: "абдукция"
+  kind: translated
+  status: adjacent
+  tip: "Вывод к наилучшему объяснению; гипотеза, объясняющая данные."
+  definition: "Вывод к наилучшему объяснению; гипотеза, объясняющая данные."
+  where: ["the-conceptual-tools-of-neoreactionary-study"]
+
+- id: ontology
+  en: "ontology"
+  ru: "онтология"
+  kind: translated
+  status: established
+  tip: "Учение о бытии и его родах."
+  definition: "Учение о бытии и его родах."
+  where: ["logic-and-ontological-foundations"]
+
+- id: metaphysics
+  en: "metaphysics"
+  ru: "метафизика"
+  kind: translated
+  status: established
+  tip: "Философская дисциплина о первых началах, бытии, причинности, форме и материи."
+  definition: "Философская дисциплина о первых началах, бытии, причинности, форме и материи."
+  where: ["a-hylomorphic-theory-of-everything"]
+
+- id: teleology
+  en: "teleology"
+  ru: "телеология"
+  kind: translated
+  status: established
+  tip: "Объяснение через цель или внутреннюю направленность."
+  definition: "Объяснение через цель или внутреннюю направленность."
+  where: ["a-hylomorphic-theory-of-everything"]
+
+- id: epistemology
+  en: "epistemology"
+  ru: "эпистемология"
+  kind: translated
+  status: established
+  tip: "Теория познания: природа, источники и границы знания."
+  definition: "Теория познания: природа, источники и границы знания."
+  where: ["the-problem-of-knowledge-and-error"]
+
+- id: solipsism
+  en: "solipsism"
+  ru: "солипсизм"
+  kind: translated
+  status: established
+  tip: "Позиция, по которой достоверно существует только собственное сознание."
+  definition: "Позиция, по которой достоверно существует только собственное сознание."
+  where: ["why-women-are-solipsistic"]
+
+- id: empathy
+  en: "empathy"
+  ru: "эмпатия"
+  kind: translated
+  status: established
+  tip: "Способность понимать и разделять чувства другого."
+  definition: "Способность понимать и разделять чувства другого."
+  where: ["sociopathic-empathy-or-how-empathetic-feeling-inhibits-empathizing"]
+
+- id: psychopathy
+  en: "psychopathy"
+  ru: "психопатия"
+  kind: translated
+  status: adjacent
+  tip: "Расстройство личности с дефицитом эмпатии, импульсивностью и манипулятивностью."
+  definition: "Расстройство личности с дефицитом эмпатии, импульсивностью и манипулятивностью."
+  where: ["sociopathic-empathy-or-how-empathetic-feeling-inhibits-empathizing"]
+
+- id: dark-triad
+  en: "Dark Triad"
+  ru: "тёмная триада"
+  kind: translated
+  status: adjacent
+  tip: "Триада психопатии, нарциссизма и макиавеллизма."
+  definition: "Триада психопатии, нарциссизма и макиавеллизма."
+  where: ["sociopathic-empathy-or-how-empathetic-feeling-inhibits-empathizing"]
+
+- id: g-factor
+  en: "g-factor"
+  ru: "g-фактор"
+  kind: translated
+  status: adjacent
+  tip: "Общий фактор интеллекта, объясняющий корреляцию между разными когнитивными тестами."
+  definition: "Общий фактор интеллекта, объясняющий корреляцию между разными когнитивными тестами."
+  where: ["iq-and-eugenics"]
+
+- id: iq
+  en: "IQ"
+  ru: "IQ"
+  kind: translated
+  status: established
+  tip: "Коэффициент интеллекта; стандартизированная оценка когнитивных способностей."
+  definition: "Коэффициент интеллекта; стандартизированная оценка когнитивных способностей."
+  where: ["iq-and-eugenics"]
+
+- id: attachment
+  en: "attachment"
+  ru: "привязанность"
+  kind: translated
+  status: adjacent
+  tip: "Эмоциональная связь ребёнка со взрослым; теория Боулби и Эйнсворт."
+  definition: "Эмоциональная связь ребёнка со взрослым; теория Боулби и Эйнсворт."
+  where: ["attachment-men-and-women"]
+
+- id: social-construct
+  en: "social construct"
+  ru: "социальный конструкт"
+  kind: translated
+  status: adjacent
+  tip: "Понятие или практика, созданные и поддерживаемые обществом, а не данные природой."
+  definition: "Понятие или практика, созданные и поддерживаемые обществом, а не данные природой."
+  where: ["explaining-gender-constructivism-to-gender-constructivists"]
+
+- id: blank-slate
+  en: "blank slate"
+  ru: "чистый лист"
+  kind: translated
+  status: adjacent
+  tip: "Идея, что человек рождается без врождённых склонностей; противник эволюционной психологии."
+  definition: "Идея, что человек рождается без врождённых склонностей; противник эволюционной психологии."
+  where: ["the-modernist-denial-of-the-other"]
+
+- id: patriarchy
+  en: "patriarchy"
+  ru: "патриархат"
+  kind: translated
+  status: adjacent
+  tip: "Общество, в котором власть и статус преимущественно принадлежат мужчинам/отцам."
+  definition: "Общество, в котором власть и статус преимущественно принадлежат мужчинам/отцам."
+  where: ["distinguishing-patriarchy-and-feminism-by-risk"]
+
+- id: feminism
+  en: "feminism"
+  ru: "феминизм"
+  kind: translated
+  status: established
+  tip: "Движение и идеология за равенство полов; у автора — объект критики с позиций полового реализма."
+  definition: "Движение и идеология за равенство полов; у автора — объект критики с позиций полового реализма."
+  where: ["feminism-is-institutionalized-misandry"]
+
+- id: misandry
+  en: "misandry"
+  ru: "мизандрия"
+  kind: translated
+  status: adjacent
+  tip: "Ненависть или предубеждение против мужчин."
+  definition: "Ненависть или предубеждение против мужчин."
+  where: ["feminism-is-institutionalized-misandry"]
+
+- id: misogyny
+  en: "misogyny"
+  ru: "мизогиния"
+  kind: translated
+  status: established
+  tip: "Ненависть или предубеждение против женщин."
+  definition: "Ненависть или предубеждение против женщин."
+  where: ["feminism-is-institutionalized-misandry"]
+
+- id: gender-roles
+  en: "gender roles"
+  ru: "гендерные роли"
+  kind: translated
+  status: adjacent
+  tip: "Социально ожидаемые модели поведения, связанные с полом."
+  definition: "Социально ожидаемые модели поведения, связанные с полом."
+  where: ["gender-role-normativity"]
+
+- id: heteronormativity
+  en: "heteronormativity"
+  ru: "гетеронормативность"
+  kind: translated
+  status: adjacent
+  tip: "Представление о гетеросексуальности как норме и естественном порядке."
+  definition: "Представление о гетеросексуальности как норме и естественном порядке."
+  where: ["the-correlation-of-disorders-and-heteronormativity"]
+
+- id: marriage
+  en: "marriage"
+  ru: "брак"
+  kind: translated
+  status: established
+  tip: "Социально признанный союз, обычно с правовыми и репродуктивными функциями."
+  definition: "Социально признанный союз, обычно с правовыми и репродуктивными функциями."
+  where: ["a-social-metaphysical-theory-of-marriage-part-1"]
+
+- id: family
+  en: "family"
+  ru: "семья"
+  kind: translated
+  status: established
+  tip: "Базовая социальная единица родства и воспитания; у автора — главный институт порядка."
+  definition: "Базовая социальная единица родства и воспитания; у автора — главный институт порядка."
+  where: ["save-the-family-save-the-world"]
+
+- id: alpha-beta
+  en: "alpha/beta"
+  ru: "альфа/бета"
+  kind: translated
+  status: adjacent
+  tip: "Иерархия мужского статуса в эволюционной психологии; у автора — аналитическая рамка, не моральная оценка."
+  definition: "Иерархия мужского статуса в эволюционной психологии; у автора — аналитическая рамка, не моральная оценка."
+  where: ["disordered-alphahood"]
+
+- id: sexual-realism
+  en: "sexual realism"
+  ru: "половой реализм"
+  kind: translated
+  status: translator
+  tip: "Признание устойчивых биологических различий между полами; родственно расовому реализму."
+  definition: "Признание устойчивых биологических различий между полами; родственно расовому реализму."
+  where: ["sexism-and-sexual-realism"]
+
+- id: eugenics
+  en: "eugenics"
+  ru: "евгеника"
+  kind: translated
+  status: adjacent
+  tip: "Учение и практика улучшения наследственных качеств населения."
+  definition: "Учение и практика улучшения наследственных качеств населения."
+  where: ["iq-and-eugenics"]
+
+- id: dysgenics
+  en: "dysgenics"
+  ru: "дисгеника"
+  kind: translated
+  status: adjacent
+  tip: "Ухудшение наследственных качеств из-за отбора, благоприятствующего менее адаптивным признакам."
+  definition: "Ухудшение наследственных качеств из-за отбора, благоприятствующего менее адаптивным признакам."
+  where: ["anti-human-pro-natalism"]
+
+- id: malthusianism
+  en: "Malthusianism"
+  ru: "мальтузианство"
+  kind: translated
+  status: adjacent
+  tip: "Учение о росте населения быстрее средств существования и неизбежных ограничениях."
+  definition: "Учение о росте населения быстрее средств существования и неизбежных ограничениях."
+  where: ["malthus-isnt-dead-population-productivity-and-decline"]
+
+- id: ur-malthusianism
+  en: "ur-Malthusianism"
+  ru: "прамальтузианство"
+  kind: translated
+  status: translator
+  tip: "Авторский термин: исходная, «первичная» версия мальтузианства, очищенная от позднейших поправок."
+  definition: "Авторский термин: исходная, «первичная» версия мальтузианства, очищенная от позднейших поправок."
+  where: ["ur-malthusianism"]
+
+- id: r-selection
+  en: "r-selection"
+  ru: "r-отбор"
+  kind: translated
+  status: adjacent
+  tip: "Стратегия размножения с многими потомками и низкими вложениями в каждого."
+  definition: "Стратегия размножения с многими потомками и низкими вложениями в каждого."
+  where: ["the-rightist-singularity"]
+
+- id: k-selection
+  en: "K-selection"
+  ru: "K-отбор"
+  kind: translated
+  status: adjacent
+  tip: "Стратегия размножения с немногими потомками и высокими вложениями в каждого."
+  definition: "Стратегия размножения с немногими потомками и высокими вложениями в каждого."
+  where: ["the-rightist-singularity"]
+
+- id: civilization
+  en: "civilization"
+  ru: "цивилизация"
+  kind: translated
+  status: established
+  tip: "Устойчивый порядок, обеспечивающий накопление, передачу и рост социального капитала."
+  definition: "Устойчивый порядок, обеспечивающий накопление, передачу и рост социального капитала."
+  where: ["the-metaphysics-of-civilization"]
+
+- id: reaction
+  en: "reaction"
+  ru: "реакция"
+  kind: translated
+  status: established
+  tip: "Политическая позиция против революции/прогрессизма и за восстановление порядка."
+  definition: "Политическая позиция против революции/прогрессизма и за восстановление порядка."
+  where: ["reaction-and-its-peripheries"]
+
+- id: reactionary
+  en: "reactionary"
+  ru: "реакционер"
+  kind: translated
+  status: established
+  tip: "Сторонник реакции; у автора — не оскорбление, а самоназвание."
+  definition: "Сторонник реакции; у автора — не оскорбление, а самоназвание."
+  where: ["conservatism-per-se"]
+
+- id: left-right
+  en: "left/right"
+  ru: "левое/правое"
+  kind: translated
+  status: adjacent
+  tip: "Политическая ось; у автора — производная от демотизма и отношения к иерархии."
+  definition: "Политическая ось; у автора — производная от демотизма и отношения к иерархии."
+  where: ["the-theory-of-demotist-singularity"]
+
+- id: progressive
+  en: "progressive"
+  ru: "прогрессист"
+  kind: translated
+  status: established
+  tip: "Сторонник прогрессивизма; в текстах — носитель идеологии Собора."
+  definition: "Сторонник прогрессивизма; в текстах — носитель идеологии Собора."
+  where: ["the-right-to-not-conform-and-progressivism"]
+
+
+- id: statism
+  en: "Statism; the State"
+  ru: "этатизм; государство"
+  kind: translated
+  status: adjacent
+  tip: "Убеждение, что государство — законный и необходимый центр общественной жизни; у автора — главная болезнь modernity."
+  definition: "Политическая установка, при которой государство рассматривается как законный и необходимый центр общественной жизни. У автора — корень «Упадка западной цивилизации» и главный противник анархизма."
+  where: ["the-anarcho-papist-manifesto"]
+
+- id: anarchism
+  en: "Anarchism"
+  ru: "анархизм"
+  kind: translated
+  status: adjacent
+  tip: "У автора — последовательное рациональное либертарианство, а не хаос и не «левая» анархия."
+  definition: "Отсутствие государства; у автора — не хаос, а общество без государства с сильными добровольными институтами, обоснованное разумом и естественным законом."
+  where: ["the-anarcho-papist-manifesto", "apologia-pro-animperium-sua"]
+
+- id: anarcho-capitalism
+  en: "Anarcho-capitalism"
+  ru: "анархо-капитализм"
+  kind: translated
+  status: adjacent
+  tip: "Анархия с частной собственностью и рынком; у автора — лишь одна из форм анархизма, не вся его позиция."
+  definition: "Политическая теория, согласно которой все услуги, включая право и защиту, могут предоставляться рынком без государства."
+  where: ["distributism-and-anarcho-capitalism"]

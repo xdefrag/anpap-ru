@@ -1,0 +1,14 @@
+{{- with .Params.series -}}
+  {{- $parts := where site.RegularPages "Params.series" . -}}
+  {{- $parts = sort $parts "Params.part" -}}
+  {{- if gt (len $parts) 1 -}}
+  <aside class="canon-series">
+    <h2>Серия</h2>
+    <ol>
+      {{- range $parts }}
+      <li{{ if eq .RelPermalink $.RelPermalink }} class="current"{{ end }}><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{- end }}
+    </ol>
+  </aside>
+  {{- end -}}
+{{- end -}}

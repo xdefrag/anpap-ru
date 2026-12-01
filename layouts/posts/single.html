@@ -1,0 +1,9 @@
+{{ define "main" }}
+<article class="markdown book-article">
+  <h1>{{ .Title }}</h1>
+  <p class="post-reading">{{ .ReadingTime }} мин чтения</p>
+  {{ partial "posts/about" . }}
+  {{ .Content }}
+  {{ partial "posts/series" . }}
+</article>
+{{ end }}
