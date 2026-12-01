@@ -268,19 +268,25 @@ a.term:hover::after, a.term:focus-visible::after {
 }
 .tag-cloud li {
   display: flex;
+  align-items: baseline;
   justify-content: space-between;
   gap: 0.5rem;
   padding: 0.12rem 0;
   font-size: var(--font-size-smaller);
+  white-space: nowrap;
 }
 .tag-cloud li a {
+  flex: 1 1 auto;
+  min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 .tag-count {
+  flex: 0 0 auto;
   color: var(--gray-500);
   font-size: var(--font-size-smallest);
+  white-space: nowrap;
 }
 .tag-all {
   display: inline-block;
@@ -292,8 +298,20 @@ a.term:hover::after, a.term:focus-visible::after {
   column-gap: 2rem;
 }
 .tag-index li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
   break-inside: avoid;
   margin-bottom: 0.25rem;
+  white-space: nowrap;
+}
+.tag-index li a {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 @media (max-width: 640px) {
   .tag-index { columns: 1; }
