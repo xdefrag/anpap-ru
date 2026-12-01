@@ -16,4 +16,4 @@ params:
   status: "translated"
 ---
 
-Этот каламбур нельзя было не использовать. В Венесуэле закончилась туалетная бумага. Спасибо Тайлеру.
+Этот каламбур нельзя было не использовать. [В Венесуэле закончилась туалетная бумага](http://rare.us/story/venezuela-completely-runs-out-of-toilet-paper/). [Спасибо Тайлеру](http://www.zerohedge.com/news/2013-05-17/venezuela-runs-out-toilet-paper).

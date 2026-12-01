@@ -2,7 +2,7 @@
 title: "Знание не важно"
 date: 2013-02-18
 slug: knowledge-isnt-important
-categories: ["epistemology", "knowledge", "philosophy"]
+categories: ["belief", "epistemology", "knowledge", "reason"]
 tags: ["belief", "empiricism", "epistemology", "knowing", "knowledge", "philosophy", "rationalism", "skepticism", "the world"]
 params:
   post: "knowledge-isnt-important"

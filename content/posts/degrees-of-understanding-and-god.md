@@ -2,7 +2,7 @@
 title: "Степени понимания и Бог"
 date: 2013-02-18
 slug: degrees-of-understanding-and-god
-categories: ["God", "knowledge", "philosophy", "religion"]
+categories: ["epistemology", "God", "meaning"]
 tags: ["epistemology", "God", "knowing", "knowing God", "knowledge", "philosophy", "religious knowledge", "understanding"]
 params:
   post: "degrees-of-understanding-and-god"

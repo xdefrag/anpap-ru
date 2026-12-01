@@ -2,7 +2,7 @@
 title: "Проблема фиатных денег по «Экономике 101»"
 date: 2013-03-06
 slug: the-problem-with-fiat-money-according-to-economics-101
-categories: ["economics", "money"]
+categories: ["economics", "finance", "money"]
 tags: ["central banks", "economic distortion", "economics", "fiat money", "finance", "malinvestment", "monetary policy", "money"]
 params:
   post: "the-problem-with-fiat-money-according-to-economics-101"

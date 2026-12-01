@@ -20,99 +20,99 @@ params:
 
 Экономика:
 
-[альтернативная стоимость](term:opportunity-cost)
+[альтернативная стоимость](http://en.wikipedia.org/wiki/Opportunity_cost)
 
-убывающая отдача
+[убывающая отдача](http://en.wikipedia.org/wiki/Diminishing_returns)
 
-[сигнализирование](term:signaling)
+[сигнализирование](http://en.wikipedia.org/wiki/Signalling_%28economics%29)
 
-теория игр
+[теория игр](http://en.wikipedia.org/wiki/Game_theory)
 
-разделение труда/специализация
+[разделение труда/специализация](http://en.wikipedia.org/wiki/Division_of_labor)
 
-граница производственных возможностей
+[граница производственных возможностей](http://en.wikipedia.org/wiki/Production%E2%80%93possibility_frontier)
 
 Идеология:
 
-двоемыслие
+[двоемыслие](http://en.wikipedia.org/wiki/Doublethink)
 
-кладистика
+[кладистика](http://en.wikipedia.org/wiki/Cladistic)
 
-морфология
+[морфология](http://en.wikipedia.org/wiki/Morphology_%28biology%29)
 
-мем
+[мем](http://en.wikipedia.org/wiki/Meme)
 
-[производство согласия](term:manufactured-consent)
+[производство согласия](http://en.wikipedia.org/wiki/Manufacturing_Consent:_The_Political_Economy_of_the_Mass_Media)
 
-классовое сознание
+[классовое сознание](http://en.wikipedia.org/wiki/Class_consciousness)
 
 Философия:
 
-четыре причины Аристотеля
+[четыре причины Аристотеля](http://en.wikipedia.org/wiki/Four_causes)
 
-эпифеномен
+[эпифеномен](http://en.wikipedia.org/wiki/Epiphenomenal)
 
-диалектика
+[диалектика](http://en.wikipedia.org/wiki/Dialectic)
 
-риторика
+[риторика](http://en.wikipedia.org/wiki/Rhetoric)
 
-[парадигма](term:paradigm)
+[парадигма](http://en.wikipedia.org/wiki/Paradigm_shift)
 
 Социальная философия:
 
-[социальный конструкт](term:social-construct)
+[социальный конструкт](http://en.wikipedia.org/wiki/Social_constructionism)
 
-гендер
+[гендер](http://en.wikipedia.org/wiki/Gender)
 
-иерархия
+[иерархия](http://en.wikipedia.org/wiki/Hierarchy)
 
-социальный капитал
+[социальный капитал](http://en.wikipedia.org/wiki/Social_capital)
 
-[число Данбара](term:dunbar-number)
+[число Данбара](http://en.wikipedia.org/wiki/Dunbar's_number)
 
-ассимиляция и интеграция
+[ассимиляция и интеграция](http://www.mtholyoke.edu/~mamma22j/classweb/turksingermany/assimilationandintegration.html)
 
 Статистика:
 
-корреляция
+[корреляция](http://en.wikipedia.org/wiki/Correlation)
 
-распределение
+[распределение](http://en.wikipedia.org/wiki/Probability_distribution)
 
-стандартное отклонение
+[стандартное отклонение](http://en.wikipedia.org/wiki/Standard_deviation)
 
-смещение отбора
+[смещение отбора](http://en.wikipedia.org/wiki/Selection_bias)
 
 Биология:
 
-созревание
+[созревание](http://en.wikipedia.org/wiki/Developmental_biology)
 
-наследственность
+[наследственность](http://en.wikipedia.org/wiki/Biological_inheritance)
 
-подвид
+[подвид](http://en.wikipedia.org/wiki/Sub-species)
 
-естественный отбор
+[естественный отбор](http://en.wikipedia.org/wiki/Natural_selection)
 
-[евгеника](term:eugenics)
+[евгеника](http://en.wikipedia.org/wiki/Eugenics)
 
 Психология:
 
-предрасположенность
+[предрасположенность](http://en.wikipedia.org/wiki/Instinct)
 
-одарённость
+[одарённость](http://en.wikipedia.org/wiki/Aptitude)
 
-эволюционная психология
+[эволюционная психология](http://en.wikipedia.org/wiki/Evolutionary_psychology)
 
-нарратив
+[нарратив](http://en.wikipedia.org/wiki/Psychological_narrative#Psychological_approach_to_narrative)
 
-«я»
+[«я»](http://en.wikipedia.org/wiki/Self)
 
 Социально-политическая философия:
 
-общественный договор
+[общественный договор](http://en.wikipedia.org/wiki/Social_contract)
 
-власть
+[власть](http://en.wikipedia.org/wiki/Power_%28social_and_political%29)
 
-[суверенитет](term:sovereignty)
+[суверенитет](http://en.wikipedia.org/wiki/Sovereignty)
 
 [формализм](term:formalism)
 

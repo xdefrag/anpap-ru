@@ -42,7 +42,7 @@ params:
 
 **Высокая теория:**
 
-- [Anarcho-Papist](/)
+- [Anarcho-Papist](https://web.archive.org/web/20150202063727/https://anarchopapist.wordpress.com/)
 - [Donal Graeme](http://donalgraeme.wordpress.com/)
 - [Social Pathologist](http://socialpathology.blogspot.com/)
 - [Moldbug](http://unqualified-reservations.blogspot.com/)

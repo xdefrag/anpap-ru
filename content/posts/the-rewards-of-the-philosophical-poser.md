@@ -2,7 +2,7 @@
 title: "Награды философского позёра"
 date: 2013-06-14
 slug: the-rewards-of-the-philosophical-poser
-categories: ["philosophy", "social interaction"]
+categories: ["advice", "ideology", "philosophy"]
 tags: ["achievement", "flattery", "philistine", "philosophy", "poser", "poseur", "posing", "praise", "prostitution", "recognition", "vulgar philosophy"]
 params:
   post: "the-rewards-of-the-philosophical-poser"

@@ -31,6 +31,7 @@ There is no test suite. Verification is a successful Hugo build plus checking ge
 - `content/posts/_index.md` uses `cascade: bookHidden: true` to keep 389 posts out of the sidebar menu. Keep it.
 - `content/pages/_index.md` has `build.render: false`; it is only a container for `/pages/...`. Do not re-add an “О блоге” page: it was intentionally removed. Site pages should stay free of translation-process/status/snapshot text.
 - Russian typography is deliberate: «ё», «ёлочки», long dashes, no translator notes.
+- Source fidelity is required: keep every original link, image, tag, and category. Do not paraphrase a linked phrase into plain text. Local images live in `static/images/original/`; BibleHub/BibleGateway links get hover previews via `data-bible-ref` and `static/js/bible-preview.js`.
 
 ## Layout and theme
 

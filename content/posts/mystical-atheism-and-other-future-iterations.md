@@ -2,7 +2,7 @@
 title: "Мистический атеизм и другие будущие итерации"
 date: 2013-03-04
 slug: mystical-atheism-and-other-future-iterations
-categories: ["God", "philosophy", "religion"]
+categories: ["belief", "philosophy", "speculations"]
 tags: ["atheism", "belief", "God", "mysticism", "philosophy", "religion", "society"]
 params:
   post: "mystical-atheism-and-other-future-iterations"

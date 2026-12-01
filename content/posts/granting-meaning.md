@@ -2,7 +2,7 @@
 title: "О даровании смысла"
 date: 2013-03-09
 slug: granting-meaning
-categories: ["epistemology", "language", "meaning", "philosophy"]
+categories: ["language", "meaning"]
 tags: ["communication", "language", "logical positivism", "meaning", "metaphysics", "philosophy"]
 params:
   post: "granting-meaning"
