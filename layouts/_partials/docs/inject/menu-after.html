@@ -10,7 +10,7 @@
     <li><a href="{{ .page.RelPermalink }}">{{ index hugo.Data.names.categories .name | default .name }}</a><span class="tag-count">{{ .count }}</span></li>
     {{- end }}
   </ul>
-  <a class="tag-all" href="{{ "/categories/" | relURL }}">Все категории</a>
+  <a class="tag-all" href="{{ printf "%s/categories/" (strings.TrimSuffix "/" site.BaseURL) }}">Все категории</a>
 </div>
 {{- $tags := slice -}}
 {{- range $name, $taxonomy := site.Taxonomies.tags -}}
@@ -24,7 +24,7 @@
     <li><a href="{{ .page.RelPermalink }}">{{ index hugo.Data.names.tags .name | default .name }}</a><span class="tag-count">{{ .count }}</span></li>
     {{- end }}
   </ul>
-  <a class="tag-all" href="{{ "/tags/" | relURL }}">Все теги</a>
+  <a class="tag-all" href="{{ printf "%s/tags/" (strings.TrimSuffix "/" site.BaseURL) }}">Все теги</a>
 </div>
 <div class="canon-theme">
   <button type="button" id="canon-theme-btn" title="Переключить тему: как в системе, светлая, тёмная">Тема: как в системе</button>
