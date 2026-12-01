@@ -352,3 +352,23 @@ a.term:hover::after, a.term:focus-visible::after {
 @media (max-width: 480px) {
   .posts-card { grid-template-columns: 7.6rem minmax(0, 1fr); }
 }
+
+/* Превью библейских стихов */
+.bible-preview {
+  position: fixed;
+  z-index: 1000;
+  max-width: 380px;
+  padding: 0.7rem 0.8rem;
+  background: var(--body-background);
+  color: var(--body-font-color);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--border-radius);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+  font-size: var(--font-size-smaller);
+  line-height: 1.45;
+  pointer-events: none;
+}
+.bible-preview[hidden] { display: none; }
+.bible-preview-ref { font-weight: 600; margin-bottom: 0.3rem; }
+.bible-preview-text { margin: 0; }
+.bible-preview-source { margin-top: 0.35rem; color: var(--gray-500); font-size: var(--font-size-smallest); }

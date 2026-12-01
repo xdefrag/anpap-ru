@@ -26,6 +26,11 @@
       {{- with .Page.GetPage (strings.TrimSuffix ".md" $destination) -}}{{- $destination = .RelPermalink -}}{{- end -}}
     {{- end -}}
   {{- end -}}
-  <a href="{{ $destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
+  {{- $bibleRef := "" -}}
+  {{- $host := (urls.Parse $destination).Host -}}
+  {{- if or (strings.Contains $host "biblehub.com") (strings.Contains $host "biblegateway.com") -}}
+    {{- $bibleRef = partial "bible/ref" $destination -}}
+  {{- end -}}
+  <a href="{{ $destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ with $bibleRef }} class="bible-ref" data-bible-ref="{{ . }}"{{ end }}>{{ .Text | safeHTML }}</a>
 {{- end -}}
 {{- /**/ -}}

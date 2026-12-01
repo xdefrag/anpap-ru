@@ -1,0 +1,18 @@
+{{- $ref := "" -}}
+{{- if strings.Contains . "biblehub.com" -}}
+  {{- $path := (urls.Parse .).Path -}}
+  {{- $parts := split (strings.TrimPrefix "/" $path) "/" -}}
+  {{- if ge (len $parts) 2 -}}
+    {{- $book := index $parts 0 -}}
+    {{- $cv := index $parts 1 -}}
+    {{- $cv = strings.TrimSuffix ".htm" $cv -}}
+    {{- $cv = replace $cv "-" ":" -}}
+    {{- $ref = printf "%s %s" (title $book) $cv -}}
+  {{- end -}}
+{{- else if strings.Contains . "biblegateway.com" -}}
+  {{- $ref = replaceRE `^.*[?&]search=([^&]+).*$` "$1" . -}}
+  {{- $ref = replace $ref "+" " " -}}
+  {{- $ref = replace $ref "%3A" ":" -}}
+  {{- $ref = replace $ref "%20" " " -}}
+{{- end -}}
+{{- return $ref -}}
