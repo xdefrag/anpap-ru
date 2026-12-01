@@ -1,0 +1,10 @@
+{{- $destination := .Destination -}}
+{{- if and (not (urls.Parse $destination).IsAbs) (strings.HasPrefix $destination "/") -}}
+  {{- $base := strings.TrimSuffix "/" site.BaseURL -}}
+  {{- $destination = printf "%s%s" $base $destination -}}
+{{- end -}}
+{{- if .Page.Site.Params.BookPortableLinks -}}
+  {{- $destination = partial "docs/links/portable-image" . -}}
+{{- end -}}
+<img src="{{ $destination | safeURL }}" alt="{{ .Text }}" {{ with .Title }}title="{{ . }}"{{ end }}/>
+{{- /**/ -}}

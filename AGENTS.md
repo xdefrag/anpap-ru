@@ -46,6 +46,6 @@ There is no test suite. Verification is a successful Hugo build plus checking ge
 ## Deploy
 
 - Push to `master`; `.github/workflows/hugo.yml` builds and deploys Pages with the Pages-provided base URL.
-- `hugo.toml` keeps `baseURL = '/'` for local work. Do not hardcode `/anpap-ru/` in content or templates.
+- `hugo.toml` keeps `baseURL = '/'` for local work. Do not hardcode `/anpap-ru/` in content or templates. Content links/images use root-relative paths (`/posts/...`, `/images/...`); `_markup/render-link.html` and `render-image.html` prepend `site.BaseURL` for GitHub Pages.
 - `public/`, `resources/_gen/`, and `.hugo_build.lock` are ignored. Do not commit build output.
 - `static/robots.txt` allows indexing because the site is public.
