@@ -1,0 +1,9 @@
+{{ define "main" }}
+{{- $term := .Data.Term | default .Title -}}
+<article class="markdown book-article">
+  <h1>{{ index hugo.Data.names.tags $term | default $term }}</h1>
+  {{- range .Pages.ByDate.Reverse }}
+    {{ partial "posts/card" . }}
+  {{- end }}
+</article>
+{{ end }}

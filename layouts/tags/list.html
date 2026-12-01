@@ -1,0 +1,15 @@
+{{ define "main" }}
+{{- $tags := slice -}}
+{{- range $name, $taxonomy := site.Taxonomies.tags -}}
+  {{- $tags = $tags | append (dict "name" $name "count" $taxonomy.Count "page" $taxonomy.Page) -}}
+{{- end -}}
+{{- $tags = sort $tags "count" "desc" -}}
+<article class="markdown book-article">
+  <h1>Теги</h1>
+  <ul class="tag-index">
+    {{- range $tags }}
+    <li><a href="{{ .page.RelPermalink }}">{{ index hugo.Data.names.tags .name | default .name }}</a> <span class="tag-count">{{ .count }}</span></li>
+    {{- end }}
+  </ul>
+</article>
+{{ end }}

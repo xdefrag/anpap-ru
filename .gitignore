@@ -2,3 +2,7 @@ public/
 resources/_gen/
 .hugo_build.lock
 .DS_Store
+
+# global gitignore ignores any path named "tags"; keep Hugo tag templates
+!layouts/tags/
+!layouts/tags/**
